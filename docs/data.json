@@ -73144,14 +73144,14 @@
   ],
   "screener": {
     "as_of": "2026-12-16",
-    "market_cap_updated": "2026-12-11T11:29:01",
+    "market_cap_updated": "2026-12-19T01:06:02",
     "stocks": [
       {
         "ticker": "A",
         "name": "Agilent Technologies",
         "sector": "Health Care",
         "industry": "Life Sciences Tools & Services",
-        "size_bucket": "Mid",
+        "size_bucket": "Large",
         "beta_1y": 1.08,
         "ret_1m": 6.07,
         "ret_3m": 17.31,
@@ -73173,7 +73173,7 @@
         "dist_52w_high": -0.83,
         "dist_52w_low": 66.75,
         "days_since_52w_high": 9.0,
-        "market_cap_m": 49783
+        "market_cap_m": 52024
       },
       {
         "ticker": "AAPL",
@@ -73202,7 +73202,7 @@
         "dist_52w_high": -8.92,
         "dist_52w_low": 32.5,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 4961723
+        "market_cap_m": 4908390
       },
       {
         "ticker": "ABBV",
@@ -73231,7 +73231,7 @@
         "dist_52w_high": -5.26,
         "dist_52w_low": 44.14,
         "days_since_52w_high": 22.0,
-        "market_cap_m": 517982
+        "market_cap_m": 504071
       },
       {
         "ticker": "ABNB",
@@ -73260,7 +73260,7 @@
         "dist_52w_high": -4.35,
         "dist_52w_low": 57.13,
         "days_since_52w_high": 113.0,
-        "market_cap_m": 108149
+        "market_cap_m": 108325
       },
       {
         "ticker": "ABT",
@@ -73289,7 +73289,7 @@
         "dist_52w_high": -17.06,
         "dist_52w_low": 26.93,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 178702
+        "market_cap_m": 181733
       },
       {
         "ticker": "ACGL",
@@ -73318,7 +73318,7 @@
         "dist_52w_high": -10.66,
         "dist_52w_low": 13.07,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 33311
+        "market_cap_m": 32614
       },
       {
         "ticker": "ACN",
@@ -73347,7 +73347,7 @@
         "dist_52w_high": -22.79,
         "dist_52w_low": 77.52,
         "days_since_52w_high": 336.0,
-        "market_cap_m": 141807
+        "market_cap_m": 131022
       },
       {
         "ticker": "ADBE",
@@ -73376,7 +73376,7 @@
         "dist_52w_high": -43.7,
         "dist_52w_low": 4.07,
         "days_since_52w_high": 359.0,
-        "market_cap_m": 79405
+        "market_cap_m": 79821
       },
       {
         "ticker": "ADI",
@@ -73405,7 +73405,7 @@
         "dist_52w_high": -23.85,
         "dist_52w_low": 25.55,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 158265
+        "market_cap_m": 177215
       },
       {
         "ticker": "ADM",
@@ -73434,7 +73434,7 @@
         "dist_52w_high": -30.95,
         "dist_52w_low": 6.64,
         "days_since_52w_high": 90.0,
-        "market_cap_m": 30011
+        "market_cap_m": 29274
       },
       {
         "ticker": "AEE",
@@ -73463,7 +73463,7 @@
         "dist_52w_high": -11.41,
         "dist_52w_low": 7.7,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 30219
+        "market_cap_m": 29555
       },
       {
         "ticker": "AEP",
@@ -73492,7 +73492,7 @@
         "dist_52w_high": -12.37,
         "dist_52w_low": 7.73,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 67559
+        "market_cap_m": 67521
       },
       {
         "ticker": "AES",
@@ -73550,7 +73550,7 @@
         "dist_52w_high": -13.25,
         "dist_52w_low": 5.82,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 59239
+        "market_cap_m": 56202
       },
       {
         "ticker": "AIG",
@@ -73579,7 +73579,7 @@
         "dist_52w_high": -14.86,
         "dist_52w_low": 2.55,
         "days_since_52w_high": 358.0,
-        "market_cap_m": 39241
+        "market_cap_m": 38613
       },
       {
         "ticker": "AIZ",
@@ -73608,7 +73608,7 @@
         "dist_52w_high": -9.7,
         "dist_52w_low": 39.88,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 15004
+        "market_cap_m": 14716
       },
       {
         "ticker": "AJG",
@@ -73637,7 +73637,7 @@
         "dist_52w_high": -5.93,
         "dist_52w_low": 43.31,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 71450
+        "market_cap_m": 71922
       },
       {
         "ticker": "AKAM",
@@ -73666,7 +73666,7 @@
         "dist_52w_high": -31.52,
         "dist_52w_low": 41.77,
         "days_since_52w_high": 217.0,
-        "market_cap_m": 15568
+        "market_cap_m": 17188
       },
       {
         "ticker": "ALB",
@@ -73695,7 +73695,7 @@
         "dist_52w_high": -63.71,
         "dist_52w_low": 1.93,
         "days_since_52w_high": 244.0,
-        "market_cap_m": 9224
+        "market_cap_m": 9592
       },
       {
         "ticker": "ALGN",
@@ -73724,7 +73724,7 @@
         "dist_52w_high": -27.9,
         "dist_52w_low": 1.82,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 10218
+        "market_cap_m": 10184
       },
       {
         "ticker": "ALL",
@@ -73753,7 +73753,7 @@
         "dist_52w_high": -10.99,
         "dist_52w_low": 28.0,
         "days_since_52w_high": 132.0,
-        "market_cap_m": 64468
+        "market_cap_m": 63406
       },
       {
         "ticker": "ALLE",
@@ -73782,7 +73782,7 @@
         "dist_52w_high": -6.81,
         "dist_52w_low": 42.94,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 15424
+        "market_cap_m": 15292
       },
       {
         "ticker": "AMAT",
@@ -73811,7 +73811,7 @@
         "dist_52w_high": -57.83,
         "dist_52w_low": 22.96,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 235619
+        "market_cap_m": 258382
       },
       {
         "ticker": "AMCR",
@@ -73840,7 +73840,7 @@
         "dist_52w_high": -19.7,
         "dist_52w_low": 9.27,
         "days_since_52w_high": 296.0,
-        "market_cap_m": 19670
+        "market_cap_m": 18728
       },
       {
         "ticker": "AMD",
@@ -73869,7 +73869,7 @@
         "dist_52w_high": -30.02,
         "dist_52w_low": 137.99,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 674356
+        "market_cap_m": 848784
       },
       {
         "ticker": "AME",
@@ -73898,7 +73898,7 @@
         "dist_52w_high": -10.7,
         "dist_52w_low": 15.67,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 51464
+        "market_cap_m": 55036
       },
       {
         "ticker": "AMGN",
@@ -73927,7 +73927,7 @@
         "dist_52w_high": -3.8,
         "dist_52w_low": 46.59,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 255132
+        "market_cap_m": 257225
       },
       {
         "ticker": "AMP",
@@ -73956,7 +73956,7 @@
         "dist_52w_high": -20.21,
         "dist_52w_low": 5.79,
         "days_since_52w_high": 125.0,
-        "market_cap_m": 41239
+        "market_cap_m": 40806
       },
       {
         "ticker": "AMT",
@@ -73985,7 +73985,7 @@
         "dist_52w_high": 0.0,
         "dist_52w_low": 21.45,
         "days_since_52w_high": 0.0,
-        "market_cap_m": 87197
+        "market_cap_m": 91946
       },
       {
         "ticker": "AMZN",
@@ -74014,7 +74014,7 @@
         "dist_52w_high": -11.88,
         "dist_52w_low": 25.91,
         "days_since_52w_high": 135.0,
-        "market_cap_m": 2702095
+        "market_cap_m": 2858778
       },
       {
         "ticker": "ANET",
@@ -74043,7 +74043,7 @@
         "dist_52w_high": -5.83,
         "dist_52w_low": 75.76,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 237608
+        "market_cap_m": 285782
       },
       {
         "ticker": "AON",
@@ -74072,7 +74072,7 @@
         "dist_52w_high": -17.81,
         "dist_52w_low": 16.29,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 68209
+        "market_cap_m": 67892
       },
       {
         "ticker": "AOS",
@@ -74101,7 +74101,7 @@
         "dist_52w_high": -25.8,
         "dist_52w_low": 7.9,
         "days_since_52w_high": 309.0,
-        "market_cap_m": 8541
+        "market_cap_m": 8175
       },
       {
         "ticker": "APA",
@@ -74130,7 +74130,7 @@
         "dist_52w_high": -27.96,
         "dist_52w_low": 65.32,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 14632
+        "market_cap_m": 13524
       },
       {
         "ticker": "APD",
@@ -74159,7 +74159,7 @@
         "dist_52w_high": -12.9,
         "dist_52w_low": 19.07,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 66325
+        "market_cap_m": 64430
       },
       {
         "ticker": "APH",
@@ -74188,7 +74188,7 @@
         "dist_52w_high": -16.94,
         "dist_52w_low": 23.56,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 180898
+        "market_cap_m": 194133
       },
       {
         "ticker": "APO",
@@ -74217,7 +74217,7 @@
         "dist_52w_high": -30.07,
         "dist_52w_low": 6.03,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 66270
+        "market_cap_m": 67380
       },
       {
         "ticker": "APP",
@@ -74246,7 +74246,7 @@
         "dist_52w_high": -38.9,
         "dist_52w_low": 96.15,
         "days_since_52w_high": 359.0,
-        "market_cap_m": 145242
+        "market_cap_m": 162914
       },
       {
         "ticker": "APTV",
@@ -74275,7 +74275,7 @@
         "dist_52w_high": -60.58,
         "dist_52w_low": 2.28,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 7261
+        "market_cap_m": 7338
       },
       {
         "ticker": "ARE",
@@ -74304,7 +74304,7 @@
         "dist_52w_high": -34.57,
         "dist_52w_low": 2.67,
         "days_since_52w_high": 327.0,
-        "market_cap_m": 6522
+        "market_cap_m": 6691
       },
       {
         "ticker": "ARES",
@@ -74333,7 +74333,7 @@
         "dist_52w_high": -29.5,
         "dist_52w_low": 28.58,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 29193
+        "market_cap_m": 29202
       },
       {
         "ticker": "ATO",
@@ -74362,7 +74362,7 @@
         "dist_52w_high": -16.32,
         "dist_52w_low": 2.98,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 28624
+        "market_cap_m": 27743
       },
       {
         "ticker": "AWK",
@@ -74391,7 +74391,7 @@
         "dist_52w_high": -3.79,
         "dist_52w_low": 26.29,
         "days_since_52w_high": 9.0,
-        "market_cap_m": 31480
+        "market_cap_m": 30634
       },
       {
         "ticker": "AXP",
@@ -74420,7 +74420,7 @@
         "dist_52w_high": -24.4,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 202627
+        "market_cap_m": 202654
       },
       {
         "ticker": "GOOG",
@@ -74449,7 +74449,7 @@
         "dist_52w_high": -34.35,
         "dist_52w_low": 1.17,
         "days_since_52w_high": 217.0,
-        "market_cap_m": 3298972
+        "market_cap_m": 3425231
       },
       {
         "ticker": "GOOGL",
@@ -74478,7 +74478,7 @@
         "dist_52w_high": -33.93,
         "dist_52w_low": 1.31,
         "days_since_52w_high": 217.0,
-        "market_cap_m": 3343722
+        "market_cap_m": 3472932
       },
       {
         "ticker": "LNT",
@@ -74507,7 +74507,7 @@
         "dist_52w_high": -11.75,
         "dist_52w_low": 8.94,
         "days_since_52w_high": 167.0,
-        "market_cap_m": 18586
+        "market_cap_m": 17982
       },
       {
         "ticker": "MMM",
@@ -74536,7 +74536,7 @@
         "dist_52w_high": -7.89,
         "dist_52w_low": 26.52,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 95316
+        "market_cap_m": 95817
       },
       {
         "ticker": "MO",
@@ -74565,7 +74565,7 @@
         "dist_52w_high": -5.75,
         "dist_52w_low": 38.84,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 128617
+        "market_cap_m": 127070
       },
       {
         "ticker": "T",
@@ -74594,7 +74594,7 @@
         "dist_52w_high": -22.11,
         "dist_52w_low": 10.45,
         "days_since_52w_high": 264.0,
-        "market_cap_m": 151369
+        "market_cap_m": 159116
       },
       {
         "ticker": "ADP",
@@ -74623,7 +74623,7 @@
         "dist_52w_high": -4.74,
         "dist_52w_low": 61.5,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 124894
+        "market_cap_m": 122778
       },
       {
         "ticker": "ADSK",
@@ -74652,7 +74652,7 @@
         "dist_52w_high": -28.03,
         "dist_52w_low": 15.5,
         "days_since_52w_high": 352.0,
-        "market_cap_m": 48038
+        "market_cap_m": 46334
       },
       {
         "ticker": "AVB",
@@ -74710,7 +74710,7 @@
         "dist_52w_high": -25.1,
         "dist_52w_low": 23.72,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 1540259
+        "market_cap_m": 1870774
       },
       {
         "ticker": "AVY",
@@ -74739,7 +74739,7 @@
         "dist_52w_high": -12.72,
         "dist_52w_low": 12.07,
         "days_since_52w_high": 295.0,
-        "market_cap_m": 13569
+        "market_cap_m": 13100
       },
       {
         "ticker": "AXON",
@@ -74768,14 +74768,14 @@
         "dist_52w_high": -39.4,
         "dist_52w_low": 34.4,
         "days_since_52w_high": 119.0,
-        "market_cap_m": 31377
+        "market_cap_m": 35896
       },
       {
         "ticker": "AZO",
         "name": "AutoZone",
         "sector": "Consumer Discretionary",
         "industry": "Automotive Retail",
-        "size_bucket": "Large",
+        "size_bucket": "Mid",
         "beta_1y": 0.7,
         "ret_1m": -10.48,
         "ret_3m": 2.91,
@@ -74797,7 +74797,7 @@
         "dist_52w_high": -24.61,
         "dist_52w_low": 4.83,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 50384
+        "market_cap_m": 46674
       },
       {
         "ticker": "BA",
@@ -74826,7 +74826,7 @@
         "dist_52w_high": -40.31,
         "dist_52w_low": 0.23,
         "days_since_52w_high": 327.0,
-        "market_cap_m": 125239
+        "market_cap_m": 123892
       },
       {
         "ticker": "BAC",
@@ -74855,7 +74855,7 @@
         "dist_52w_high": -30.91,
         "dist_52w_low": 1.29,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 312717
+        "market_cap_m": 321274
       },
       {
         "ticker": "BALL",
@@ -74884,7 +74884,7 @@
         "dist_52w_high": -7.84,
         "dist_52w_low": 21.56,
         "days_since_52w_high": 44.0,
-        "market_cap_m": 16651
+        "market_cap_m": 16227
       },
       {
         "ticker": "BAX",
@@ -74913,7 +74913,7 @@
         "dist_52w_high": -10.02,
         "dist_52w_low": 61.46,
         "days_since_52w_high": 134.0,
-        "market_cap_m": 12991
+        "market_cap_m": 13322
       },
       {
         "ticker": "BBY",
@@ -74942,7 +74942,7 @@
         "dist_52w_high": -12.15,
         "dist_52w_low": 68.17,
         "days_since_52w_high": 37.0,
-        "market_cap_m": 20707
+        "market_cap_m": 20016
       },
       {
         "ticker": "BDX",
@@ -74971,7 +74971,7 @@
         "dist_52w_high": -6.17,
         "dist_52w_low": 47.53,
         "days_since_52w_high": 21.0,
-        "market_cap_m": 55657
+        "market_cap_m": 56475
       },
       {
         "ticker": "BF-B",
@@ -75000,7 +75000,7 @@
         "dist_52w_high": -10.82,
         "dist_52w_low": 21.1,
         "days_since_52w_high": 41.0,
-        "market_cap_m": 13293
+        "market_cap_m": 12555
       },
       {
         "ticker": "BG",
@@ -75029,7 +75029,7 @@
         "dist_52w_high": -34.29,
         "dist_52w_low": 2.72,
         "days_since_52w_high": 196.0,
-        "market_cap_m": 17333
+        "market_cap_m": 16722
       },
       {
         "ticker": "BIIB",
@@ -75058,7 +75058,7 @@
         "dist_52w_high": -3.05,
         "dist_52w_low": 81.77,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 44554
+        "market_cap_m": 44160
       },
       {
         "ticker": "BK",
@@ -75116,7 +75116,7 @@
         "dist_52w_high": -33.35,
         "dist_52w_low": 0.81,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 112730
+        "market_cap_m": 113950
       },
       {
         "ticker": "BKR",
@@ -75145,7 +75145,7 @@
         "dist_52w_high": -36.07,
         "dist_52w_low": 1.77,
         "days_since_52w_high": 230.0,
-        "market_cap_m": 46397
+        "market_cap_m": 46873
       },
       {
         "ticker": "BLDR",
@@ -75203,7 +75203,7 @@
         "dist_52w_high": -11.72,
         "dist_52w_low": 17.3,
         "days_since_52w_high": 35.0,
-        "market_cap_m": 168485
+        "market_cap_m": 170840
       },
       {
         "ticker": "BMY",
@@ -75232,7 +75232,7 @@
         "dist_52w_high": -21.49,
         "dist_52w_low": 2.47,
         "days_since_52w_high": 104.0,
-        "market_cap_m": 124689
+        "market_cap_m": 112384
       },
       {
         "ticker": "BR",
@@ -75261,7 +75261,7 @@
         "dist_52w_high": -15.99,
         "dist_52w_low": 41.13,
         "days_since_52w_high": 364.0,
-        "market_cap_m": 22004
+        "market_cap_m": 21661
       },
       {
         "ticker": "BRK-B",
@@ -75290,7 +75290,7 @@
         "dist_52w_high": -5.86,
         "dist_52w_low": 19.93,
         "days_since_52w_high": 33.0,
-        "market_cap_m": 1197273
+        "market_cap_m": 1224084
       },
       {
         "ticker": "BRO",
@@ -75319,7 +75319,7 @@
         "dist_52w_high": -11.47,
         "dist_52w_low": 31.68,
         "days_since_52w_high": 363.0,
-        "market_cap_m": 24462
+        "market_cap_m": 24107
       },
       {
         "ticker": "BSX",
@@ -75348,7 +75348,7 @@
         "dist_52w_high": -53.66,
         "dist_52w_low": 9.93,
         "days_since_52w_high": 343.0,
-        "market_cap_m": 61921
+        "market_cap_m": 65241
       },
       {
         "ticker": "BX",
@@ -75377,14 +75377,14 @@
         "dist_52w_high": -32.88,
         "dist_52w_low": 6.23,
         "days_since_52w_high": 334.0,
-        "market_cap_m": 88905
+        "market_cap_m": 89878
       },
       {
         "ticker": "BXP",
         "name": "BXP, Inc.",
         "sector": "Real Estate",
         "industry": "Office REITs",
-        "size_bucket": "Small",
+        "size_bucket": "Mid",
         "beta_1y": 1.1,
         "ret_1m": -4.26,
         "ret_3m": -4.29,
@@ -75406,7 +75406,7 @@
         "dist_52w_high": -16.14,
         "dist_52w_low": 20.61,
         "days_since_52w_high": 140.0,
-        "market_cap_m": 9936
+        "market_cap_m": 10022
       },
       {
         "ticker": "CAH",
@@ -75435,7 +75435,7 @@
         "dist_52w_high": -6.96,
         "dist_52w_low": 44.71,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 61905
+        "market_cap_m": 61991
       },
       {
         "ticker": "CARR",
@@ -75464,7 +75464,7 @@
         "dist_52w_high": -35.41,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 174.0,
-        "market_cap_m": 41890
+        "market_cap_m": 40245
       },
       {
         "ticker": "CASY",
@@ -75493,7 +75493,7 @@
         "dist_52w_high": -18.31,
         "dist_52w_low": 36.83,
         "days_since_52w_high": 188.0,
-        "market_cap_m": 27347
+        "market_cap_m": 28615
       },
       {
         "ticker": "CAT",
@@ -75522,7 +75522,7 @@
         "dist_52w_high": -48.86,
         "dist_52w_low": 6.7,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 242616
+        "market_cap_m": 261337
       },
       {
         "ticker": "CBOE",
@@ -75551,7 +75551,7 @@
         "dist_52w_high": -6.48,
         "dist_52w_low": 57.03,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 38976
+        "market_cap_m": 38674
       },
       {
         "ticker": "CBRE",
@@ -75580,7 +75580,7 @@
         "dist_52w_high": -23.52,
         "dist_52w_low": 7.88,
         "days_since_52w_high": 321.0,
-        "market_cap_m": 38232
+        "market_cap_m": 38811
       },
       {
         "ticker": "CCL",
@@ -75609,7 +75609,7 @@
         "dist_52w_high": -15.23,
         "dist_52w_low": 31.62,
         "days_since_52w_high": 313.0,
-        "market_cap_m": 39142
+        "market_cap_m": 42019
       },
       {
         "ticker": "CDNS",
@@ -75638,7 +75638,7 @@
         "dist_52w_high": -26.22,
         "dist_52w_low": 15.65,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 81581
+        "market_cap_m": 88989
       },
       {
         "ticker": "CDW",
@@ -75667,7 +75667,7 @@
         "dist_52w_high": -5.63,
         "dist_52w_low": 75.04,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 21417
+        "market_cap_m": 23227
       },
       {
         "ticker": "CF",
@@ -75675,7 +75675,7 @@
         "sector": "Materials",
         "industry": "Fertilizers & Agricultural Chemicals",
         "size_bucket": "Mid",
-        "beta_1y": -0.8,
+        "beta_1y": -0.79,
         "ret_1m": -12.04,
         "ret_3m": -21.22,
         "ret_6m": -0.41,
@@ -75696,7 +75696,7 @@
         "dist_52w_high": -24.31,
         "dist_52w_low": 37.77,
         "days_since_52w_high": 105.0,
-        "market_cap_m": 16906
+        "market_cap_m": 15938
       },
       {
         "ticker": "CHRW",
@@ -75725,7 +75725,7 @@
         "dist_52w_high": -34.0,
         "dist_52w_low": 10.92,
         "days_since_52w_high": 148.0,
-        "market_cap_m": 16230
+        "market_cap_m": 16603
       },
       {
         "ticker": "CNC",
@@ -75754,7 +75754,7 @@
         "dist_52w_high": -21.77,
         "dist_52w_low": 86.98,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 30620
+        "market_cap_m": 30867
       },
       {
         "ticker": "CNP",
@@ -75783,7 +75783,7 @@
         "dist_52w_high": -13.99,
         "dist_52w_low": 5.79,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 27277
+        "market_cap_m": 26363
       },
       {
         "ticker": "COF",
@@ -75812,7 +75812,7 @@
         "dist_52w_high": -36.37,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 102261
+        "market_cap_m": 102832
       },
       {
         "ticker": "COR",
@@ -75841,7 +75841,7 @@
         "dist_52w_high": -6.23,
         "dist_52w_low": 38.25,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 68291
+        "market_cap_m": 67000
       },
       {
         "ticker": "CPB",
@@ -75899,7 +75899,7 @@
         "dist_52w_high": -17.69,
         "dist_52w_low": 1.25,
         "days_since_52w_high": 162.0,
-        "market_cap_m": 9671
+        "market_cap_m": 9696
       },
       {
         "ticker": "CRL",
@@ -75928,7 +75928,7 @@
         "dist_52w_high": -9.93,
         "dist_52w_low": 125.95,
         "days_since_52w_high": 48.0,
-        "market_cap_m": 15700
+        "market_cap_m": 16563
       },
       {
         "ticker": "CVNA",
@@ -75957,7 +75957,7 @@
         "dist_52w_high": -19.8,
         "dist_52w_low": 36.41,
         "days_since_52w_high": 328.0,
-        "market_cap_m": 53676
+        "market_cap_m": 57571
       },
       {
         "ticker": "SCHW",
@@ -75986,7 +75986,7 @@
         "dist_52w_high": -21.23,
         "dist_52w_low": 4.89,
         "days_since_52w_high": 114.0,
-        "market_cap_m": 159587
+        "market_cap_m": 160139
       },
       {
         "ticker": "TECH",
@@ -76044,7 +76044,7 @@
         "dist_52w_high": -17.84,
         "dist_52w_low": 48.22,
         "days_since_52w_high": 37.0,
-        "market_cap_m": 44553
+        "market_cap_m": 44644
       },
       {
         "ticker": "C",
@@ -76073,7 +76073,7 @@
         "dist_52w_high": -27.6,
         "dist_52w_low": 1.12,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 180401
+        "market_cap_m": 182801
       },
       {
         "ticker": "CAG",
@@ -76131,7 +76131,7 @@
         "dist_52w_high": -8.6,
         "dist_52w_low": 16.51,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 139971
+        "market_cap_m": 135470
       },
       {
         "ticker": "CCI",
@@ -76160,7 +76160,7 @@
         "dist_52w_high": -7.1,
         "dist_52w_low": 32.76,
         "days_since_52w_high": 194.0,
-        "market_cap_m": 36668
+        "market_cap_m": 38306
       },
       {
         "ticker": "CEG",
@@ -76189,7 +76189,7 @@
         "dist_52w_high": -31.1,
         "dist_52w_low": 11.54,
         "days_since_52w_high": 348.0,
-        "market_cap_m": 81981
+        "market_cap_m": 96225
       },
       {
         "ticker": "CFG",
@@ -76218,7 +76218,7 @@
         "dist_52w_high": -28.58,
         "dist_52w_low": 1.16,
         "days_since_52w_high": 124.0,
-        "market_cap_m": 23362
+        "market_cap_m": 22934
       },
       {
         "ticker": "CHD",
@@ -76247,7 +76247,7 @@
         "dist_52w_high": -4.16,
         "dist_52w_low": 33.48,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 26355
+        "market_cap_m": 26060
       },
       {
         "ticker": "CHTR",
@@ -76276,7 +76276,7 @@
         "dist_52w_high": -30.56,
         "dist_52w_low": 68.67,
         "days_since_52w_high": 309.0,
-        "market_cap_m": 19979
+        "market_cap_m": 21049
       },
       {
         "ticker": "CI",
@@ -76305,7 +76305,7 @@
         "dist_52w_high": -21.68,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 55.0,
-        "market_cap_m": 69905
+        "market_cap_m": 67119
       },
       {
         "ticker": "CIEN",
@@ -76334,7 +76334,7 @@
         "dist_52w_high": -55.44,
         "dist_52w_low": 37.04,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 33122
+        "market_cap_m": 41577
       },
       {
         "ticker": "CINF",
@@ -76363,7 +76363,7 @@
         "dist_52w_high": -10.62,
         "dist_52w_low": 12.32,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 27733
+        "market_cap_m": 27105
       },
       {
         "ticker": "CL",
@@ -76392,7 +76392,7 @@
         "dist_52w_high": -6.67,
         "dist_52w_low": 24.03,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 78045
+        "market_cap_m": 75676
       },
       {
         "ticker": "CLX",
@@ -76421,7 +76421,7 @@
         "dist_52w_high": -12.99,
         "dist_52w_low": 35.89,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 13613
+        "market_cap_m": 13226
       },
       {
         "ticker": "CMCSA",
@@ -76450,7 +76450,7 @@
         "dist_52w_high": -20.3,
         "dist_52w_low": 23.86,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 93320
+        "market_cap_m": 94528
       },
       {
         "ticker": "CME",
@@ -76479,7 +76479,7 @@
         "dist_52w_high": -5.13,
         "dist_52w_low": 40.47,
         "days_since_52w_high": 14.0,
-        "market_cap_m": 114693
+        "market_cap_m": 111776
       },
       {
         "ticker": "CMG",
@@ -76508,7 +76508,7 @@
         "dist_52w_high": -13.24,
         "dist_52w_low": 28.85,
         "days_since_52w_high": 327.0,
-        "market_cap_m": 49840
+        "market_cap_m": 45198
       },
       {
         "ticker": "CMI",
@@ -76537,7 +76537,7 @@
         "dist_52w_high": -41.72,
         "dist_52w_low": 5.06,
         "days_since_52w_high": 174.0,
-        "market_cap_m": 57899
+        "market_cap_m": 59354
       },
       {
         "ticker": "CMS",
@@ -76566,14 +76566,14 @@
         "dist_52w_high": -15.07,
         "dist_52w_low": 8.45,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 22048
+        "market_cap_m": 21615
       },
       {
         "ticker": "COHR",
         "name": "Coherent Corp.",
         "sector": "Information Technology",
         "industry": "Electronic Components",
-        "size_bucket": "Mid",
+        "size_bucket": "Large",
         "beta_1y": 2.01,
         "ret_1m": 27.31,
         "ret_3m": -12.5,
@@ -76595,7 +76595,7 @@
         "dist_52w_high": -39.33,
         "dist_52w_low": 52.56,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 47111
+        "market_cap_m": 57776
       },
       {
         "ticker": "COIN",
@@ -76624,7 +76624,7 @@
         "dist_52w_high": -66.17,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 336.0,
-        "market_cap_m": 26633
+        "market_cap_m": 24800
       },
       {
         "ticker": "COO",
@@ -76653,7 +76653,7 @@
         "dist_52w_high": -30.19,
         "dist_52w_low": 10.49,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 11508
+        "market_cap_m": 10865
       },
       {
         "ticker": "COP",
@@ -76682,7 +76682,7 @@
         "dist_52w_high": -19.79,
         "dist_52w_low": 37.16,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 159852
+        "market_cap_m": 153479
       },
       {
         "ticker": "COST",
@@ -76711,7 +76711,7 @@
         "dist_52w_high": -8.28,
         "dist_52w_low": 22.75,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 472518
+        "market_cap_m": 461977
       },
       {
         "ticker": "CPAY",
@@ -76740,7 +76740,7 @@
         "dist_52w_high": -3.35,
         "dist_52w_low": 58.25,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 28623
+        "market_cap_m": 30162
       },
       {
         "ticker": "CPRT",
@@ -76769,7 +76769,7 @@
         "dist_52w_high": -20.94,
         "dist_52w_low": 25.01,
         "days_since_52w_high": 324.0,
-        "market_cap_m": 29598
+        "market_cap_m": 28183
       },
       {
         "ticker": "CRH",
@@ -76798,7 +76798,7 @@
         "dist_52w_high": -35.6,
         "dist_52w_low": 6.45,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 59551
+        "market_cap_m": 57097
       },
       {
         "ticker": "CRWD",
@@ -76827,7 +76827,7 @@
         "dist_52w_high": -15.68,
         "dist_52w_low": 168.53,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 241747
+        "market_cap_m": 262946
       },
       {
         "ticker": "CSCO",
@@ -76856,7 +76856,7 @@
         "dist_52w_high": -7.58,
         "dist_52w_low": 64.69,
         "days_since_52w_high": 195.0,
-        "market_cap_m": 457639
+        "market_cap_m": 516342
       },
       {
         "ticker": "CSGP",
@@ -76885,7 +76885,7 @@
         "dist_52w_high": -56.03,
         "dist_52w_low": 10.72,
         "days_since_52w_high": 351.0,
-        "market_cap_m": 12943
+        "market_cap_m": 12255
       },
       {
         "ticker": "CSX",
@@ -76914,7 +76914,7 @@
         "dist_52w_high": -12.04,
         "dist_52w_low": 34.02,
         "days_since_52w_high": 145.0,
-        "market_cap_m": 88870
+        "market_cap_m": 88723
       },
       {
         "ticker": "CTAS",
@@ -76943,7 +76943,7 @@
         "dist_52w_high": -4.99,
         "dist_52w_low": 33.4,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 87476
+        "market_cap_m": 89171
       },
       {
         "ticker": "CTRA",
@@ -77001,7 +77001,7 @@
         "dist_52w_high": -33.11,
         "dist_52w_low": 48.98,
         "days_since_52w_high": 336.0,
-        "market_cap_m": 28015
+        "market_cap_m": 26692
       },
       {
         "ticker": "CTVA",
@@ -77059,7 +77059,7 @@
         "dist_52w_high": -30.19,
         "dist_52w_low": 10.46,
         "days_since_52w_high": 148.0,
-        "market_cap_m": 104981
+        "market_cap_m": 101091
       },
       {
         "ticker": "CVX",
@@ -77088,7 +77088,7 @@
         "dist_52w_high": -18.13,
         "dist_52w_low": 32.67,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 409919
+        "market_cap_m": 391363
       },
       {
         "ticker": "DAL",
@@ -77117,7 +77117,7 @@
         "dist_52w_high": -15.23,
         "dist_52w_low": 37.04,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 52738
+        "market_cap_m": 53719
       },
       {
         "ticker": "DDOG",
@@ -77146,7 +77146,7 @@
         "dist_52w_high": -36.47,
         "dist_52w_low": 81.55,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 62969
+        "market_cap_m": 73335
       },
       {
         "ticker": "DE",
@@ -77175,14 +77175,14 @@
         "dist_52w_high": -14.87,
         "dist_52w_low": 30.39,
         "days_since_52w_high": 84.0,
-        "market_cap_m": 171083
+        "market_cap_m": 167898
       },
       {
         "ticker": "DECK",
         "name": "Deckers Brands",
         "sector": "Consumer Discretionary",
         "industry": "Footwear",
-        "size_bucket": "Small",
+        "size_bucket": "Mid",
         "beta_1y": 1.83,
         "ret_1m": -11.56,
         "ret_3m": -7.4,
@@ -77204,7 +77204,7 @@
         "dist_52w_high": -38.97,
         "dist_52w_low": 1.11,
         "days_since_52w_high": 295.0,
-        "market_cap_m": 9962
+        "market_cap_m": 10104
       },
       {
         "ticker": "DELL",
@@ -77233,7 +77233,7 @@
         "dist_52w_high": -45.16,
         "dist_52w_low": 191.44,
         "days_since_52w_high": 90.0,
-        "market_cap_m": 240057
+        "market_cap_m": 220886
       },
       {
         "ticker": "DHR",
@@ -77262,7 +77262,7 @@
         "dist_52w_high": -4.26,
         "dist_52w_low": 42.82,
         "days_since_52w_high": 329.0,
-        "market_cap_m": 156289
+        "market_cap_m": 164042
       },
       {
         "ticker": "DRI",
@@ -77291,7 +77291,7 @@
         "dist_52w_high": -6.83,
         "dist_52w_low": 25.83,
         "days_since_52w_high": 14.0,
-        "market_cap_m": 26377
+        "market_cap_m": 27762
       },
       {
         "ticker": "DVA",
@@ -77320,7 +77320,7 @@
         "dist_52w_high": -35.49,
         "dist_52w_low": 49.66,
         "days_since_52w_high": 140.0,
-        "market_cap_m": 10095
+        "market_cap_m": 10148
       },
       {
         "ticker": "DVN",
@@ -77349,7 +77349,7 @@
         "dist_52w_high": -24.39,
         "dist_52w_low": 14.99,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 49099
+        "market_cap_m": 46649
       },
       {
         "ticker": "ED",
@@ -77378,7 +77378,7 @@
         "dist_52w_high": -6.71,
         "dist_52w_low": 16.69,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 44086
+        "market_cap_m": 42671
       },
       {
         "ticker": "FIX",
@@ -77407,7 +77407,7 @@
         "dist_52w_high": -44.21,
         "dist_52w_low": 30.53,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 37735
+        "market_cap_m": 42591
       },
       {
         "ticker": "GLW",
@@ -77436,7 +77436,7 @@
         "dist_52w_high": -58.7,
         "dist_52w_low": 24.12,
         "days_since_52w_high": 170.0,
-        "market_cap_m": 87036
+        "market_cap_m": 96150
       },
       {
         "ticker": "KO",
@@ -77465,7 +77465,7 @@
         "dist_52w_high": -6.37,
         "dist_52w_low": 38.85,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 409455
+        "market_cap_m": 401712
       },
       {
         "ticker": "STZ",
@@ -77494,7 +77494,7 @@
         "dist_52w_high": -17.25,
         "dist_52w_low": 22.3,
         "days_since_52w_high": 315.0,
-        "market_cap_m": 24140
+        "market_cap_m": 23108
       },
       {
         "ticker": "D",
@@ -77523,7 +77523,7 @@
         "dist_52w_high": -11.55,
         "dist_52w_low": 12.27,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 57761
+        "market_cap_m": 57506
       },
       {
         "ticker": "DASH",
@@ -77552,7 +77552,7 @@
         "dist_52w_high": -29.91,
         "dist_52w_low": 13.27,
         "days_since_52w_high": 112.0,
-        "market_cap_m": 72538
+        "market_cap_m": 74844
       },
       {
         "ticker": "DD",
@@ -77581,7 +77581,7 @@
         "dist_52w_high": -7.32,
         "dist_52w_low": 24.0,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 20153
+        "market_cap_m": 20433
       },
       {
         "ticker": "DG",
@@ -77610,7 +77610,7 @@
         "dist_52w_high": -11.72,
         "dist_52w_low": 34.91,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 29445
+        "market_cap_m": 30839
       },
       {
         "ticker": "DHI",
@@ -77639,7 +77639,7 @@
         "dist_52w_high": -20.89,
         "dist_52w_low": 0.15,
         "days_since_52w_high": 306.0,
-        "market_cap_m": 38328
+        "market_cap_m": 34910
       },
       {
         "ticker": "DLR",
@@ -77668,7 +77668,7 @@
         "dist_52w_high": -17.72,
         "dist_52w_low": 14.18,
         "days_since_52w_high": 240.0,
-        "market_cap_m": 61213
+        "market_cap_m": 65394
       },
       {
         "ticker": "DLTR",
@@ -77697,7 +77697,7 @@
         "dist_52w_high": -5.13,
         "dist_52w_low": 69.02,
         "days_since_52w_high": 22.0,
-        "market_cap_m": 26882
+        "market_cap_m": 28100
       },
       {
         "ticker": "DOV",
@@ -77726,7 +77726,7 @@
         "dist_52w_high": -17.49,
         "dist_52w_low": 3.21,
         "days_since_52w_high": 299.0,
-        "market_cap_m": 26020
+        "market_cap_m": 26350
       },
       {
         "ticker": "DOW",
@@ -77755,7 +77755,7 @@
         "dist_52w_high": -40.22,
         "dist_52w_low": 10.89,
         "days_since_52w_high": 261.0,
-        "market_cap_m": 19552
+        "market_cap_m": 18546
       },
       {
         "ticker": "DPZ",
@@ -77784,7 +77784,7 @@
         "dist_52w_high": -17.0,
         "dist_52w_low": 27.92,
         "days_since_52w_high": 364.0,
-        "market_cap_m": 12041
+        "market_cap_m": 12115
       },
       {
         "ticker": "DTE",
@@ -77813,7 +77813,7 @@
         "dist_52w_high": -14.39,
         "dist_52w_low": 9.41,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 28254
+        "market_cap_m": 28033
       },
       {
         "ticker": "DUK",
@@ -77842,7 +77842,7 @@
         "dist_52w_high": -7.15,
         "dist_52w_low": 9.44,
         "days_since_52w_high": 275.0,
-        "market_cap_m": 100653
+        "market_cap_m": 97838
       },
       {
         "ticker": "DXCM",
@@ -77871,7 +77871,7 @@
         "dist_52w_high": -15.67,
         "dist_52w_low": 35.28,
         "days_since_52w_high": 117.0,
-        "market_cap_m": 28374
+        "market_cap_m": 29519
       },
       {
         "ticker": "EA",
@@ -77929,7 +77929,7 @@
         "dist_52w_high": -19.14,
         "dist_52w_low": 27.87,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 44523
+        "market_cap_m": 44374
       },
       {
         "ticker": "ECL",
@@ -77958,7 +77958,7 @@
         "dist_52w_high": -5.74,
         "dist_52w_low": 20.83,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 84140
+        "market_cap_m": 84707
       },
       {
         "ticker": "EFX",
@@ -77987,7 +77987,7 @@
         "dist_52w_high": -26.03,
         "dist_52w_low": 22.0,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 20387
+        "market_cap_m": 19613
       },
       {
         "ticker": "EG",
@@ -78016,7 +78016,7 @@
         "dist_52w_high": -11.38,
         "dist_52w_low": 21.71,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 14908
+        "market_cap_m": 14432
       },
       {
         "ticker": "EIX",
@@ -78045,7 +78045,7 @@
         "dist_52w_high": -22.19,
         "dist_52w_low": 21.51,
         "days_since_52w_high": 147.0,
-        "market_cap_m": 24076
+        "market_cap_m": 24511
       },
       {
         "ticker": "EL",
@@ -78074,7 +78074,7 @@
         "dist_52w_high": -11.52,
         "dist_52w_low": 56.92,
         "days_since_52w_high": 315.0,
-        "market_cap_m": 38856
+        "market_cap_m": 38998
       },
       {
         "ticker": "ELV",
@@ -78103,7 +78103,7 @@
         "dist_52w_high": -19.87,
         "dist_52w_low": 28.16,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 81589
+        "market_cap_m": 80111
       },
       {
         "ticker": "EME",
@@ -78132,7 +78132,7 @@
         "dist_52w_high": -30.78,
         "dist_52w_low": 9.73,
         "days_since_52w_high": 224.0,
-        "market_cap_m": 27637
+        "market_cap_m": 30088
       },
       {
         "ticker": "EMR",
@@ -78161,7 +78161,7 @@
         "dist_52w_high": -8.09,
         "dist_52w_low": 27.27,
         "days_since_52w_high": 48.0,
-        "market_cap_m": 83848
+        "market_cap_m": 89229
       },
       {
         "ticker": "EOG",
@@ -78190,7 +78190,7 @@
         "dist_52w_high": -18.9,
         "dist_52w_low": 34.19,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 76699
+        "market_cap_m": 73334
       },
       {
         "ticker": "EPAM",
@@ -78248,7 +78248,7 @@
         "dist_52w_high": -7.31,
         "dist_52w_low": 39.77,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 96848
+        "market_cap_m": 104364
       },
       {
         "ticker": "EQR",
@@ -78306,7 +78306,7 @@
         "dist_52w_high": -33.06,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 266.0,
-        "market_cap_m": 31859
+        "market_cap_m": 29357
       },
       {
         "ticker": "ERIE",
@@ -78335,7 +78335,7 @@
         "dist_52w_high": -12.63,
         "dist_52w_low": 20.6,
         "days_since_52w_high": 313.0,
-        "market_cap_m": 14036
+        "market_cap_m": 13336
       },
       {
         "ticker": "ES",
@@ -78364,7 +78364,7 @@
         "dist_52w_high": -9.17,
         "dist_52w_low": 8.25,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 26503
+        "market_cap_m": 26296
       },
       {
         "ticker": "ESS",
@@ -78393,7 +78393,7 @@
         "dist_52w_high": -9.15,
         "dist_52w_low": 14.34,
         "days_since_52w_high": 167.0,
-        "market_cap_m": 17284
+        "market_cap_m": 17394
       },
       {
         "ticker": "ETN",
@@ -78422,7 +78422,7 @@
         "dist_52w_high": -31.46,
         "dist_52w_low": 2.91,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 124293
+        "market_cap_m": 130280
       },
       {
         "ticker": "ETR",
@@ -78451,7 +78451,7 @@
         "dist_52w_high": -13.94,
         "dist_52w_low": 11.56,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 49928
+        "market_cap_m": 49293
       },
       {
         "ticker": "EVRG",
@@ -78480,7 +78480,7 @@
         "dist_52w_high": -9.17,
         "dist_52w_low": 12.46,
         "days_since_52w_high": 33.0,
-        "market_cap_m": 19595
+        "market_cap_m": 19116
       },
       {
         "ticker": "EW",
@@ -78509,7 +78509,7 @@
         "dist_52w_high": -1.1,
         "dist_52w_low": 40.62,
         "days_since_52w_high": 9.0,
-        "market_cap_m": 60409
+        "market_cap_m": 60892
       },
       {
         "ticker": "EXC",
@@ -78538,7 +78538,7 @@
         "dist_52w_high": -14.91,
         "dist_52w_low": 6.44,
         "days_since_52w_high": 275.0,
-        "market_cap_m": 45991
+        "market_cap_m": 44946
       },
       {
         "ticker": "EXE",
@@ -78567,7 +78567,7 @@
         "dist_52w_high": -29.6,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 266.0,
-        "market_cap_m": 19553
+        "market_cap_m": 19169
       },
       {
         "ticker": "EXPD",
@@ -78596,7 +78596,7 @@
         "dist_52w_high": -5.51,
         "dist_52w_low": 41.53,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 25898
+        "market_cap_m": 25751
       },
       {
         "ticker": "EXPE",
@@ -78625,7 +78625,7 @@
         "dist_52w_high": -32.12,
         "dist_52w_low": 22.21,
         "days_since_52w_high": 114.0,
-        "market_cap_m": 29441
+        "market_cap_m": 27859
       },
       {
         "ticker": "EXR",
@@ -78654,14 +78654,14 @@
         "dist_52w_high": -4.12,
         "dist_52w_low": 21.26,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 32901
+        "market_cap_m": 32537
       },
       {
         "ticker": "FANG",
         "name": "Diamondback Energy",
         "sector": "Energy",
         "industry": "Oil & Gas Exploration & Production",
-        "size_bucket": "Large",
+        "size_bucket": "Mid",
         "beta_1y": -0.34,
         "ret_1m": -8.35,
         "ret_3m": -17.44,
@@ -78683,7 +78683,7 @@
         "dist_52w_high": -23.91,
         "dist_52w_low": 16.46,
         "days_since_52w_high": 226.0,
-        "market_cap_m": 50390
+        "market_cap_m": 47417
       },
       {
         "ticker": "FAST",
@@ -78712,7 +78712,7 @@
         "dist_52w_high": -7.76,
         "dist_52w_low": 28.39,
         "days_since_52w_high": 34.0,
-        "market_cap_m": 59304
+        "market_cap_m": 59843
       },
       {
         "ticker": "FDS",
@@ -78741,7 +78741,7 @@
         "dist_52w_high": -11.99,
         "dist_52w_low": 59.99,
         "days_since_52w_high": 44.0,
-        "market_cap_m": 11126
+        "market_cap_m": 10700
       },
       {
         "ticker": "FDX",
@@ -78770,7 +78770,7 @@
         "dist_52w_high": -27.55,
         "dist_52w_low": 4.53,
         "days_since_52w_high": 230.0,
-        "market_cap_m": 70264
+        "market_cap_m": 70531
       },
       {
         "ticker": "FFIV",
@@ -78799,7 +78799,7 @@
         "dist_52w_high": -8.94,
         "dist_52w_low": 71.18,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 22001
+        "market_cap_m": 25787
       },
       {
         "ticker": "FICO",
@@ -78828,7 +78828,7 @@
         "dist_52w_high": -63.28,
         "dist_52w_low": 11.06,
         "days_since_52w_high": 365.0,
-        "market_cap_m": 13344
+        "market_cap_m": 13538
       },
       {
         "ticker": "FIS",
@@ -78857,7 +78857,7 @@
         "dist_52w_high": -65.68,
         "dist_52w_low": 2.27,
         "days_since_52w_high": 342.0,
-        "market_cap_m": 12021
+        "market_cap_m": 12469
       },
       {
         "ticker": "FRT",
@@ -78886,7 +78886,7 @@
         "dist_52w_high": -15.24,
         "dist_52w_low": 10.02,
         "days_since_52w_high": 142.0,
-        "market_cap_m": 9486
+        "market_cap_m": 9363
       },
       {
         "ticker": "SATS",
@@ -78944,7 +78944,7 @@
         "dist_52w_high": -21.55,
         "dist_52w_low": 28.95,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 656796
+        "market_cap_m": 629465
       },
       {
         "ticker": "BEN",
@@ -78973,7 +78973,7 @@
         "dist_52w_high": -15.34,
         "dist_52w_low": 37.05,
         "days_since_52w_high": 35.0,
-        "market_cap_m": 16574
+        "market_cap_m": 15949
       },
       {
         "ticker": "DOC",
@@ -79002,7 +79002,7 @@
         "dist_52w_high": -13.37,
         "dist_52w_low": 28.32,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 13598
+        "market_cap_m": 13977
       },
       {
         "ticker": "F",
@@ -79031,7 +79031,7 @@
         "dist_52w_high": -34.46,
         "dist_52w_low": 2.33,
         "days_since_52w_high": 201.0,
-        "market_cap_m": 45563
+        "market_cap_m": 47360
       },
       {
         "ticker": "FCX",
@@ -79060,7 +79060,7 @@
         "dist_52w_high": -39.79,
         "dist_52w_low": 4.61,
         "days_since_52w_high": 113.0,
-        "market_cap_m": 73698
+        "market_cap_m": 73024
       },
       {
         "ticker": "FE",
@@ -79068,7 +79068,7 @@
         "sector": "Utilities",
         "industry": "Electric Utilities",
         "size_bucket": "Mid",
-        "beta_1y": 0.28,
+        "beta_1y": 0.29,
         "ret_1m": -7.09,
         "ret_3m": -3.39,
         "ret_6m": -4.25,
@@ -79089,7 +79089,7 @@
         "dist_52w_high": -14.89,
         "dist_52w_low": 2.7,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 26669
+        "market_cap_m": 26148
       },
       {
         "ticker": "FISV",
@@ -79118,7 +79118,7 @@
         "dist_52w_high": -32.54,
         "dist_52w_low": 6.22,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 25953
+        "market_cap_m": 26054
       },
       {
         "ticker": "FITB",
@@ -79147,7 +79147,7 @@
         "dist_52w_high": -24.15,
         "dist_52w_low": 4.69,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 42517
+        "market_cap_m": 42047
       },
       {
         "ticker": "FOX",
@@ -79176,7 +79176,7 @@
         "dist_52w_high": -8.62,
         "dist_52w_low": 38.75,
         "days_since_52w_high": 345.0,
-        "market_cap_m": 26768
+        "market_cap_m": 25793
       },
       {
         "ticker": "FOXA",
@@ -79205,7 +79205,7 @@
         "dist_52w_high": -8.82,
         "dist_52w_low": 41.55,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 40202
+        "market_cap_m": 38856
       },
       {
         "ticker": "FSLR",
@@ -79234,7 +79234,7 @@
         "dist_52w_high": -55.84,
         "dist_52w_low": 2.14,
         "days_since_52w_high": 196.0,
-        "market_cap_m": 15127
+        "market_cap_m": 16070
       },
       {
         "ticker": "FTNT",
@@ -79263,7 +79263,7 @@
         "dist_52w_high": -10.59,
         "dist_52w_low": 131.46,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 125922
+        "market_cap_m": 139463
       },
       {
         "ticker": "FTV",
@@ -79292,7 +79292,7 @@
         "dist_52w_high": -8.29,
         "dist_52w_low": 19.22,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 19034
+        "market_cap_m": 19186
       },
       {
         "ticker": "GD",
@@ -79321,7 +79321,7 @@
         "dist_52w_high": -9.34,
         "dist_52w_low": 14.86,
         "days_since_52w_high": 128.0,
-        "market_cap_m": 101896
+        "market_cap_m": 99286
       },
       {
         "ticker": "GDDY",
@@ -79350,7 +79350,7 @@
         "dist_52w_high": -20.13,
         "dist_52w_low": 35.5,
         "days_since_52w_high": 362.0,
-        "market_cap_m": 12067
+        "market_cap_m": 11603
       },
       {
         "ticker": "GE",
@@ -79379,7 +79379,7 @@
         "dist_52w_high": -16.01,
         "dist_52w_low": 17.18,
         "days_since_52w_high": 133.0,
-        "market_cap_m": 346173
+        "market_cap_m": 350761
       },
       {
         "ticker": "GEHC",
@@ -79408,7 +79408,7 @@
         "dist_52w_high": -12.38,
         "dist_52w_low": 29.75,
         "days_since_52w_high": 342.0,
-        "market_cap_m": 35194
+        "market_cap_m": 35231
       },
       {
         "ticker": "GEN",
@@ -79437,7 +79437,7 @@
         "dist_52w_high": -7.44,
         "dist_52w_low": 69.76,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 18884
+        "market_cap_m": 18985
       },
       {
         "ticker": "GEV",
@@ -79466,7 +79466,7 @@
         "dist_52w_high": -34.71,
         "dist_52w_low": 25.06,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 183093
+        "market_cap_m": 216416
       },
       {
         "ticker": "GILD",
@@ -79495,7 +79495,7 @@
         "dist_52w_high": -12.93,
         "dist_52w_low": 31.97,
         "days_since_52w_high": 22.0,
-        "market_cap_m": 210101
+        "market_cap_m": 194187
       },
       {
         "ticker": "GIS",
@@ -79524,7 +79524,7 @@
         "dist_52w_high": -37.15,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 17062
+        "market_cap_m": 16007
       },
       {
         "ticker": "GL",
@@ -79553,7 +79553,7 @@
         "dist_52w_high": -24.33,
         "dist_52w_low": 4.43,
         "days_since_52w_high": 132.0,
-        "market_cap_m": 11152
+        "market_cap_m": 10441
       },
       {
         "ticker": "GM",
@@ -79582,7 +79582,7 @@
         "dist_52w_high": -10.69,
         "dist_52w_low": 14.04,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 68943
+        "market_cap_m": 71786
       },
       {
         "ticker": "GNRC",
@@ -79611,7 +79611,7 @@
         "dist_52w_high": -26.08,
         "dist_52w_low": 60.19,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 11990
+        "market_cap_m": 13724
       },
       {
         "ticker": "GPC",
@@ -79640,7 +79640,7 @@
         "dist_52w_high": -23.88,
         "dist_52w_low": 21.76,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 17014
+        "market_cap_m": 15882
       },
       {
         "ticker": "GPN",
@@ -79669,7 +79669,7 @@
         "dist_52w_high": -16.29,
         "dist_52w_low": 36.65,
         "days_since_52w_high": 36.0,
-        "market_cap_m": 22886
+        "market_cap_m": 23243
       },
       {
         "ticker": "GRMN",
@@ -79698,7 +79698,7 @@
         "dist_52w_high": -12.76,
         "dist_52w_low": 38.03,
         "days_since_52w_high": 128.0,
-        "market_cap_m": 53554
+        "market_cap_m": 52903
       },
       {
         "ticker": "GS",
@@ -79727,7 +79727,7 @@
         "dist_52w_high": -31.17,
         "dist_52w_low": 2.48,
         "days_since_52w_high": 154.0,
-        "market_cap_m": 228048
+        "market_cap_m": 237359
       },
       {
         "ticker": "HAL",
@@ -79756,7 +79756,7 @@
         "dist_52w_high": -35.6,
         "dist_52w_low": 3.32,
         "days_since_52w_high": 211.0,
-        "market_cap_m": 25004
+        "market_cap_m": 24318
       },
       {
         "ticker": "HAS",
@@ -79785,7 +79785,7 @@
         "dist_52w_high": -4.93,
         "dist_52w_low": 55.42,
         "days_since_52w_high": 35.0,
-        "market_cap_m": 16410
+        "market_cap_m": 15716
       },
       {
         "ticker": "HBAN",
@@ -79814,7 +79814,7 @@
         "dist_52w_high": -32.69,
         "dist_52w_low": 1.66,
         "days_since_52w_high": 313.0,
-        "market_cap_m": 27288
+        "market_cap_m": 26664
       },
       {
         "ticker": "HCA",
@@ -79843,7 +79843,7 @@
         "dist_52w_high": -12.01,
         "dist_52w_low": 32.56,
         "days_since_52w_high": 282.0,
-        "market_cap_m": 99669
+        "market_cap_m": 102412
       },
       {
         "ticker": "HD",
@@ -79872,7 +79872,7 @@
         "dist_52w_high": -15.42,
         "dist_52w_low": 16.86,
         "days_since_52w_high": 306.0,
-        "market_cap_m": 344409
+        "market_cap_m": 331487
       },
       {
         "ticker": "HIG",
@@ -79901,7 +79901,7 @@
         "dist_52w_high": -15.6,
         "dist_52w_low": 0.48,
         "days_since_52w_high": 140.0,
-        "market_cap_m": 34809
+        "market_cap_m": 33242
       },
       {
         "ticker": "HII",
@@ -79930,7 +79930,7 @@
         "dist_52w_high": -35.4,
         "dist_52w_low": 14.03,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 12191
+        "market_cap_m": 12157
       },
       {
         "ticker": "HLT",
@@ -79959,7 +79959,7 @@
         "dist_52w_high": -7.76,
         "dist_52w_low": 22.64,
         "days_since_52w_high": 36.0,
-        "market_cap_m": 81356
+        "market_cap_m": 78008
       },
       {
         "ticker": "HON",
@@ -79988,7 +79988,7 @@
         "dist_52w_high": -13.2,
         "dist_52w_low": 11.24,
         "days_since_52w_high": 134.0,
-        "market_cap_m": 72091
+        "market_cap_m": 72199
       },
       {
         "ticker": "HPE",
@@ -80017,7 +80017,7 @@
         "dist_52w_high": -39.61,
         "dist_52w_low": 123.23,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 57588
+        "market_cap_m": 63472
       },
       {
         "ticker": "HPQ",
@@ -80046,7 +80046,7 @@
         "dist_52w_high": -20.07,
         "dist_52w_low": 58.35,
         "days_since_52w_high": 96.0,
-        "market_cap_m": 25999
+        "market_cap_m": 26442
       },
       {
         "ticker": "HRL",
@@ -80075,7 +80075,7 @@
         "dist_52w_high": -31.35,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 10490
+        "market_cap_m": 10077
       },
       {
         "ticker": "HSIC",
@@ -80104,7 +80104,7 @@
         "dist_52w_high": -7.46,
         "dist_52w_low": 21.87,
         "days_since_52w_high": 104.0,
-        "market_cap_m": 9387
+        "market_cap_m": 9417
       },
       {
         "ticker": "HST",
@@ -80133,7 +80133,7 @@
         "dist_52w_high": -9.35,
         "dist_52w_low": 34.93,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 17321
+        "market_cap_m": 16464
       },
       {
         "ticker": "HSY",
@@ -80162,7 +80162,7 @@
         "dist_52w_high": -29.2,
         "dist_52w_low": 6.14,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 35913
+        "market_cap_m": 33917
       },
       {
         "ticker": "HUBB",
@@ -80191,7 +80191,7 @@
         "dist_52w_high": -24.63,
         "dist_52w_low": 4.15,
         "days_since_52w_high": 237.0,
-        "market_cap_m": 22110
+        "market_cap_m": 23004
       },
       {
         "ticker": "HUM",
@@ -80220,7 +80220,7 @@
         "dist_52w_high": -7.67,
         "dist_52w_low": 161.53,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 51074
+        "market_cap_m": 51855
       },
       {
         "ticker": "HWM",
@@ -80249,7 +80249,7 @@
         "dist_52w_high": -19.72,
         "dist_52w_low": 26.37,
         "days_since_52w_high": 120.0,
-        "market_cap_m": 88285
+        "market_cap_m": 95590
       },
       {
         "ticker": "IBM",
@@ -80278,7 +80278,7 @@
         "dist_52w_high": -18.67,
         "dist_52w_low": 30.13,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 263103
+        "market_cap_m": 261402
       },
       {
         "ticker": "IDXX",
@@ -80307,7 +80307,7 @@
         "dist_52w_high": -3.54,
         "dist_52w_low": 38.51,
         "days_since_52w_high": 338.0,
-        "market_cap_m": 55748
+        "market_cap_m": 55996
       },
       {
         "ticker": "IEX",
@@ -80336,7 +80336,7 @@
         "dist_52w_high": -6.49,
         "dist_52w_low": 28.01,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 16419
+        "market_cap_m": 16971
       },
       {
         "ticker": "IT",
@@ -80365,7 +80365,7 @@
         "dist_52w_high": -32.21,
         "dist_52w_low": 37.26,
         "days_since_52w_high": 351.0,
-        "market_cap_m": 11461
+        "market_cap_m": 11001
       },
       {
         "ticker": "ITW",
@@ -80394,7 +80394,7 @@
         "dist_52w_high": -10.13,
         "dist_52w_low": 9.32,
         "days_since_52w_high": 306.0,
-        "market_cap_m": 78428
+        "market_cap_m": 77777
       },
       {
         "ticker": "IBKR",
@@ -80423,7 +80423,7 @@
         "dist_52w_high": -22.45,
         "dist_52w_low": 22.07,
         "days_since_52w_high": 113.0,
-        "market_cap_m": 35039
+        "market_cap_m": 36869
       },
       {
         "ticker": "ICE",
@@ -80452,7 +80452,7 @@
         "dist_52w_high": -5.7,
         "dist_52w_low": 41.23,
         "days_since_52w_high": 7.0,
-        "market_cap_m": 101209
+        "market_cap_m": 98532
       },
       {
         "ticker": "IFF",
@@ -80481,7 +80481,7 @@
         "dist_52w_high": -17.59,
         "dist_52w_low": 22.21,
         "days_since_52w_high": 44.0,
-        "market_cap_m": 20314
+        "market_cap_m": 19856
       },
       {
         "ticker": "INCY",
@@ -80510,7 +80510,7 @@
         "dist_52w_high": -10.51,
         "dist_52w_low": 28.77,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 23736
+        "market_cap_m": 23920
       },
       {
         "ticker": "INTC",
@@ -80539,7 +80539,7 @@
         "dist_52w_high": -61.93,
         "dist_52w_low": 48.82,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 283183
+        "market_cap_m": 312522
       },
       {
         "ticker": "INTU",
@@ -80568,7 +80568,7 @@
         "dist_52w_high": -59.91,
         "dist_52w_low": 5.81,
         "days_since_52w_high": 355.0,
-        "market_cap_m": 73590
+        "market_cap_m": 73181
       },
       {
         "ticker": "INVH",
@@ -80597,7 +80597,7 @@
         "dist_52w_high": -11.41,
         "dist_52w_low": 12.47,
         "days_since_52w_high": 170.0,
-        "market_cap_m": 15550
+        "market_cap_m": 15602
       },
       {
         "ticker": "IP",
@@ -80626,7 +80626,7 @@
         "dist_52w_high": -40.13,
         "dist_52w_low": 0.73,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 15634
+        "market_cap_m": 15438
       },
       {
         "ticker": "IQV",
@@ -80655,7 +80655,7 @@
         "dist_52w_high": -4.22,
         "dist_52w_low": 70.79,
         "days_since_52w_high": 54.0,
-        "market_cap_m": 42022
+        "market_cap_m": 44316
       },
       {
         "ticker": "IR",
@@ -80684,7 +80684,7 @@
         "dist_52w_high": -16.44,
         "dist_52w_low": 20.38,
         "days_since_52w_high": 302.0,
-        "market_cap_m": 31916
+        "market_cap_m": 32058
       },
       {
         "ticker": "IRM",
@@ -80713,7 +80713,7 @@
         "dist_52w_high": -17.59,
         "dist_52w_low": 40.19,
         "days_since_52w_high": 176.0,
-        "market_cap_m": 30427
+        "market_cap_m": 33375
       },
       {
         "ticker": "ISRG",
@@ -80742,7 +80742,7 @@
         "dist_52w_high": -31.32,
         "dist_52w_low": 22.63,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 137146
+        "market_cap_m": 144720
       },
       {
         "ticker": "IVZ",
@@ -80771,7 +80771,7 @@
         "dist_52w_high": -19.12,
         "dist_52w_low": 18.31,
         "days_since_52w_high": 111.0,
-        "market_cap_m": 12276
+        "market_cap_m": 12228
       },
       {
         "ticker": "J",
@@ -80800,7 +80800,7 @@
         "dist_52w_high": -11.25,
         "dist_52w_low": 32.58,
         "days_since_52w_high": 44.0,
-        "market_cap_m": 17323
+        "market_cap_m": 16941
       },
       {
         "ticker": "JBHT",
@@ -80829,7 +80829,7 @@
         "dist_52w_high": -29.33,
         "dist_52w_low": 8.87,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 20830
+        "market_cap_m": 20577
       },
       {
         "ticker": "JBL",
@@ -80858,7 +80858,7 @@
         "dist_52w_high": -25.47,
         "dist_52w_low": 35.26,
         "days_since_52w_high": 184.0,
-        "market_cap_m": 23793
+        "market_cap_m": 32123
       },
       {
         "ticker": "JCI",
@@ -80887,7 +80887,7 @@
         "dist_52w_high": -13.83,
         "dist_52w_low": 23.79,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 80211
+        "market_cap_m": 85462
       },
       {
         "ticker": "JKHY",
@@ -80916,7 +80916,7 @@
         "dist_52w_high": -22.64,
         "dist_52w_low": 20.28,
         "days_since_52w_high": 336.0,
-        "market_cap_m": 11273
+        "market_cap_m": 10609
       },
       {
         "ticker": "JNJ",
@@ -80945,7 +80945,7 @@
         "dist_52w_high": -11.29,
         "dist_52w_low": 24.74,
         "days_since_52w_high": 33.0,
-        "market_cap_m": 619136
+        "market_cap_m": 611722
       },
       {
         "ticker": "JPM",
@@ -80974,7 +80974,7 @@
         "dist_52w_high": -20.04,
         "dist_52w_low": 3.77,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 805128
+        "market_cap_m": 807916
       },
       {
         "ticker": "KDP",
@@ -81003,7 +81003,7 @@
         "dist_52w_high": -15.48,
         "dist_52w_low": 27.74,
         "days_since_52w_high": 35.0,
-        "market_cap_m": 47240
+        "market_cap_m": 47568
       },
       {
         "ticker": "KEY",
@@ -81032,14 +81032,14 @@
         "dist_52w_high": -27.43,
         "dist_52w_low": 0.35,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 19303
+        "market_cap_m": 18913
       },
       {
         "ticker": "KEYS",
         "name": "Keysight Technologies",
         "sector": "Information Technology",
         "industry": "Electronic Equipment & Instruments",
-        "size_bucket": "Mid",
+        "size_bucket": "Large",
         "beta_1y": 1.43,
         "ret_1m": 10.22,
         "ret_3m": -5.01,
@@ -81061,7 +81061,7 @@
         "dist_52w_high": -18.87,
         "dist_52w_low": 58.58,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 48894
+        "market_cap_m": 56539
       },
       {
         "ticker": "KHC",
@@ -81090,7 +81090,7 @@
         "dist_52w_high": -15.6,
         "dist_52w_low": 9.9,
         "days_since_52w_high": 140.0,
-        "market_cap_m": 29596
+        "market_cap_m": 27808
       },
       {
         "ticker": "KIM",
@@ -81119,7 +81119,7 @@
         "dist_52w_high": -7.77,
         "dist_52w_low": 23.07,
         "days_since_52w_high": 142.0,
-        "market_cap_m": 16612
+        "market_cap_m": 16406
       },
       {
         "ticker": "KKR",
@@ -81148,7 +81148,7 @@
         "dist_52w_high": -36.59,
         "dist_52w_low": 2.49,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 78490
+        "market_cap_m": 82291
       },
       {
         "ticker": "KLAC",
@@ -81177,7 +81177,7 @@
         "dist_52w_high": -53.3,
         "dist_52w_low": 20.38,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 177529
+        "market_cap_m": 199119
       },
       {
         "ticker": "KMB",
@@ -81206,7 +81206,7 @@
         "dist_52w_high": -10.77,
         "dist_52w_low": 10.03,
         "days_since_52w_high": 162.0,
-        "market_cap_m": 63681
+        "market_cap_m": 63104
       },
       {
         "ticker": "KMI",
@@ -81235,7 +81235,7 @@
         "dist_52w_high": -10.19,
         "dist_52w_low": 18.57,
         "days_since_52w_high": 54.0,
-        "market_cap_m": 71354
+        "market_cap_m": 72468
       },
       {
         "ticker": "KR",
@@ -81264,7 +81264,7 @@
         "dist_52w_high": -10.91,
         "dist_52w_low": 21.29,
         "days_since_52w_high": 278.0,
-        "market_cap_m": 39428
+        "market_cap_m": 40080
       },
       {
         "ticker": "KVUE",
@@ -81322,7 +81322,7 @@
         "dist_52w_high": -14.38,
         "dist_52w_low": 0.42,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 21701
+        "market_cap_m": 20855
       },
       {
         "ticker": "LDOS",
@@ -81351,7 +81351,7 @@
         "dist_52w_high": -32.57,
         "dist_52w_low": 33.41,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 17482
+        "market_cap_m": 16961
       },
       {
         "ticker": "LEN",
@@ -81380,7 +81380,7 @@
         "dist_52w_high": -42.74,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 337.0,
-        "market_cap_m": 18042
+        "market_cap_m": 15230
       },
       {
         "ticker": "LH",
@@ -81409,7 +81409,7 @@
         "dist_52w_high": -1.73,
         "dist_52w_low": 52.02,
         "days_since_52w_high": 7.0,
-        "market_cap_m": 30700
+        "market_cap_m": 30886
       },
       {
         "ticker": "LHX",
@@ -81438,7 +81438,7 @@
         "dist_52w_high": -32.01,
         "dist_52w_low": 9.75,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 49354
+        "market_cap_m": 49159
       },
       {
         "ticker": "LII",
@@ -81467,7 +81467,7 @@
         "dist_52w_high": -40.17,
         "dist_52w_low": 3.2,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 12129
+        "market_cap_m": 11830
       },
       {
         "ticker": "LIN",
@@ -81496,7 +81496,7 @@
         "dist_52w_high": -10.74,
         "dist_52w_low": 16.84,
         "days_since_52w_high": 167.0,
-        "market_cap_m": 233205
+        "market_cap_m": 226856
       },
       {
         "ticker": "LITE",
@@ -81525,7 +81525,7 @@
         "dist_52w_high": -44.38,
         "dist_52w_low": 99.41,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 50112
+        "market_cap_m": 62681
       },
       {
         "ticker": "LLY",
@@ -81554,7 +81554,7 @@
         "dist_52w_high": -7.79,
         "dist_52w_low": 56.38,
         "days_since_52w_high": 33.0,
-        "market_cap_m": 1220303
+        "market_cap_m": 1171330
       },
       {
         "ticker": "LMT",
@@ -81583,7 +81583,7 @@
         "dist_52w_high": -14.54,
         "dist_52w_low": 23.65,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 142842
+        "market_cap_m": 138871
       },
       {
         "ticker": "LOW",
@@ -81612,7 +81612,7 @@
         "dist_52w_high": -24.65,
         "dist_52w_low": 20.06,
         "days_since_52w_high": 306.0,
-        "market_cap_m": 128138
+        "market_cap_m": 122421
       },
       {
         "ticker": "LRCX",
@@ -81641,14 +81641,14 @@
         "dist_52w_high": -57.34,
         "dist_52w_low": 19.43,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 222190
+        "market_cap_m": 246312
       },
       {
         "ticker": "LULU",
         "name": "Lululemon Athletica",
         "sector": "Consumer Discretionary",
         "industry": "Apparel, Accessories & Luxury Goods",
-        "size_bucket": "Mid",
+        "size_bucket": "Small",
         "beta_1y": 1.69,
         "ret_1m": -14.19,
         "ret_3m": -8.94,
@@ -81670,7 +81670,7 @@
         "dist_52w_high": -58.08,
         "dist_52w_low": 0.04,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 10164
+        "market_cap_m": 9784
       },
       {
         "ticker": "LVS",
@@ -81699,7 +81699,7 @@
         "dist_52w_high": -48.87,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 365.0,
-        "market_cap_m": 23142
+        "market_cap_m": 22120
       },
       {
         "ticker": "LYB",
@@ -81728,7 +81728,7 @@
         "dist_52w_high": -45.52,
         "dist_52w_low": 6.51,
         "days_since_52w_high": 261.0,
-        "market_cap_m": 16291
+        "market_cap_m": 15189
       },
       {
         "ticker": "LYV",
@@ -81757,7 +81757,7 @@
         "dist_52w_high": -1.75,
         "dist_52w_low": 41.13,
         "days_since_52w_high": 5.0,
-        "market_cap_m": 45579
+        "market_cap_m": 44917
       },
       {
         "ticker": "MPC",
@@ -81786,7 +81786,7 @@
         "dist_52w_high": -29.79,
         "dist_52w_low": 110.4,
         "days_since_52w_high": 63.0,
-        "market_cap_m": 97540
+        "market_cap_m": 97970
       },
       {
         "ticker": "MTB",
@@ -81815,7 +81815,7 @@
         "dist_52w_high": -27.19,
         "dist_52w_low": 0.4,
         "days_since_52w_high": 124.0,
-        "market_cap_m": 27971
+        "market_cap_m": 27086
       },
       {
         "ticker": "PODD",
@@ -81844,7 +81844,7 @@
         "dist_52w_high": -53.57,
         "dist_52w_low": 6.47,
         "days_since_52w_high": 343.0,
-        "market_cap_m": 9288
+        "market_cap_m": 9557
       },
       {
         "ticker": "MA",
@@ -81873,7 +81873,7 @@
         "dist_52w_high": -5.14,
         "dist_52w_low": 36.28,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 577886
+        "market_cap_m": 570446
       },
       {
         "ticker": "MAA",
@@ -81902,7 +81902,7 @@
         "dist_52w_high": -17.52,
         "dist_52w_low": 3.87,
         "days_since_52w_high": 167.0,
-        "market_cap_m": 13344
+        "market_cap_m": 13571
       },
       {
         "ticker": "MAR",
@@ -81931,7 +81931,7 @@
         "dist_52w_high": -8.41,
         "dist_52w_low": 29.6,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 108484
+        "market_cap_m": 103767
       },
       {
         "ticker": "MAS",
@@ -81960,7 +81960,7 @@
         "dist_52w_high": -12.29,
         "dist_52w_low": 31.6,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 15923
+        "market_cap_m": 14934
       },
       {
         "ticker": "MCD",
@@ -81989,7 +81989,7 @@
         "dist_52w_high": -17.74,
         "dist_52w_low": 20.84,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 199963
+        "market_cap_m": 199455
       },
       {
         "ticker": "MCHP",
@@ -82018,7 +82018,7 @@
         "dist_52w_high": -42.38,
         "dist_52w_low": 7.85,
         "days_since_52w_high": 224.0,
-        "market_cap_m": 31130
+        "market_cap_m": 35108
       },
       {
         "ticker": "MCK",
@@ -82047,7 +82047,7 @@
         "dist_52w_high": -6.2,
         "dist_52w_low": 42.94,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 124884
+        "market_cap_m": 122265
       },
       {
         "ticker": "MCO",
@@ -82076,7 +82076,7 @@
         "dist_52w_high": -13.82,
         "dist_52w_low": 12.8,
         "days_since_52w_high": 335.0,
-        "market_cap_m": 82096
+        "market_cap_m": 81258
       },
       {
         "ticker": "MDLZ",
@@ -82105,7 +82105,7 @@
         "dist_52w_high": -7.7,
         "dist_52w_low": 22.56,
         "days_since_52w_high": 21.0,
-        "market_cap_m": 82710
+        "market_cap_m": 79887
       },
       {
         "ticker": "MDT",
@@ -82134,7 +82134,7 @@
         "dist_52w_high": -10.01,
         "dist_52w_low": 28.07,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 110204
+        "market_cap_m": 114312
       },
       {
         "ticker": "MET",
@@ -82163,7 +82163,7 @@
         "dist_52w_high": -16.97,
         "dist_52w_low": 27.02,
         "days_since_52w_high": 55.0,
-        "market_cap_m": 57540
+        "market_cap_m": 56132
       },
       {
         "ticker": "META",
@@ -82192,7 +82192,7 @@
         "dist_52w_high": -12.82,
         "dist_52w_low": 28.95,
         "days_since_52w_high": 83.0,
-        "market_cap_m": 1659870
+        "market_cap_m": 1821220
       },
       {
         "ticker": "MGM",
@@ -82221,7 +82221,7 @@
         "dist_52w_high": -35.77,
         "dist_52w_low": 19.4,
         "days_since_52w_high": 198.0,
-        "market_cap_m": 8339
+        "market_cap_m": 8491
       },
       {
         "ticker": "MKC",
@@ -82250,7 +82250,7 @@
         "dist_52w_high": -33.95,
         "dist_52w_low": 6.28,
         "days_since_52w_high": 307.0,
-        "market_cap_m": 12947
+        "market_cap_m": 12694
       },
       {
         "ticker": "MLM",
@@ -82279,7 +82279,7 @@
         "dist_52w_high": -23.51,
         "dist_52w_low": 14.83,
         "days_since_52w_high": 309.0,
-        "market_cap_m": 38610
+        "market_cap_m": 38777
       },
       {
         "ticker": "MNST",
@@ -82308,7 +82308,7 @@
         "dist_52w_high": -12.07,
         "dist_52w_low": 23.22,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 83821
+        "market_cap_m": 86718
       },
       {
         "ticker": "MOS",
@@ -82337,7 +82337,7 @@
         "dist_52w_high": -33.42,
         "dist_52w_low": 20.9,
         "days_since_52w_high": 279.0,
-        "market_cap_m": 6577
+        "market_cap_m": 6806
       },
       {
         "ticker": "MPWR",
@@ -82366,7 +82366,7 @@
         "dist_52w_high": -18.18,
         "dist_52w_low": 52.86,
         "days_since_52w_high": 196.0,
-        "market_cap_m": 62884
+        "market_cap_m": 74989
       },
       {
         "ticker": "MRK",
@@ -82395,7 +82395,7 @@
         "dist_52w_high": -14.18,
         "dist_52w_low": 37.65,
         "days_since_52w_high": 113.0,
-        "market_cap_m": 343852
+        "market_cap_m": 335323
       },
       {
         "ticker": "MRNA",
@@ -82424,7 +82424,7 @@
         "dist_52w_high": -17.91,
         "dist_52w_low": 648.83,
         "days_since_52w_high": 37.0,
-        "market_cap_m": 96583
+        "market_cap_m": 97417
       },
       {
         "ticker": "MRSH",
@@ -82453,7 +82453,7 @@
         "dist_52w_high": -5.18,
         "dist_52w_low": 31.41,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 99264
+        "market_cap_m": 98664
       },
       {
         "ticker": "MS",
@@ -82482,7 +82482,7 @@
         "dist_52w_high": -29.4,
         "dist_52w_low": 4.53,
         "days_since_52w_high": 154.0,
-        "market_cap_m": 253791
+        "market_cap_m": 262920
       },
       {
         "ticker": "MSCI",
@@ -82511,7 +82511,7 @@
         "dist_52w_high": -6.22,
         "dist_52w_low": 24.03,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 46274
+        "market_cap_m": 45459
       },
       {
         "ticker": "MSFT",
@@ -82540,7 +82540,7 @@
         "dist_52w_high": -24.02,
         "dist_52w_low": 19.69,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 3279408
+        "market_cap_m": 3357754
       },
       {
         "ticker": "MSI",
@@ -82569,7 +82569,7 @@
         "dist_52w_high": -4.36,
         "dist_52w_low": 49.43,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 90051
+        "market_cap_m": 92319
       },
       {
         "ticker": "MTD",
@@ -82598,7 +82598,7 @@
         "dist_52w_high": -5.64,
         "dist_52w_low": 62.15,
         "days_since_52w_high": 37.0,
-        "market_cap_m": 33124
+        "market_cap_m": 33148
       },
       {
         "ticker": "MU",
@@ -82627,7 +82627,7 @@
         "dist_52w_high": -33.93,
         "dist_52w_low": 255.82,
         "days_since_52w_high": 174.0,
-        "market_cap_m": 805542
+        "market_cap_m": 915177
       },
       {
         "ticker": "NCLH",
@@ -82656,7 +82656,7 @@
         "dist_52w_high": -28.58,
         "dist_52w_low": 26.56,
         "days_since_52w_high": 293.0,
-        "market_cap_m": 8607
+        "market_cap_m": 8960
       },
       {
         "ticker": "NDAQ",
@@ -82685,7 +82685,7 @@
         "dist_52w_high": -5.82,
         "dist_52w_low": 42.19,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 62250
+        "market_cap_m": 62300
       },
       {
         "ticker": "NDSN",
@@ -82694,27 +82694,27 @@
         "industry": "Industrial Machinery & Supplies & Components",
         "size_bucket": "Mid",
         "beta_1y": 1.26,
-        "ret_1m": 0.94,
-        "ret_3m": 4.45,
-        "ret_6m": 12.51,
-        "ret_ytd": 35.5,
-        "ret_1y": 37.83,
-        "ret_3y": 41.48,
-        "ret_5y": 28.7,
-        "vol_1y": 24.83,
-        "vol_3y": 25.22,
-        "sharpe_1y": 1.52,
-        "sharpe_3y": 0.49,
+        "ret_1m": 0.65,
+        "ret_3m": 4.14,
+        "ret_6m": 12.18,
+        "ret_ytd": 35.11,
+        "ret_1y": 37.43,
+        "ret_3y": 41.07,
+        "ret_5y": 28.33,
+        "vol_1y": 24.8,
+        "vol_3y": 25.21,
+        "sharpe_1y": 1.51,
+        "sharpe_3y": 0.48,
         "maxdd_1y": -14.15,
         "maxdd_3y": -39.15,
         "maxdd_5y": -39.15,
         "calmar_3y": 0.31,
         "high_52w": 338.59,
         "low_52w": 234.83,
-        "dist_52w_high": -3.84,
-        "dist_52w_low": 38.65,
+        "dist_52w_high": -4.11,
+        "dist_52w_low": 38.25,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 17679
+        "market_cap_m": 17993
       },
       {
         "ticker": "NEE",
@@ -82743,7 +82743,7 @@
         "dist_52w_high": -18.18,
         "dist_52w_low": 6.09,
         "days_since_52w_high": 230.0,
-        "market_cap_m": 172881
+        "market_cap_m": 172482
       },
       {
         "ticker": "NEM",
@@ -82772,7 +82772,7 @@
         "dist_52w_high": -23.89,
         "dist_52w_low": 15.31,
         "days_since_52w_high": 113.0,
-        "market_cap_m": 111744
+        "market_cap_m": 110279
       },
       {
         "ticker": "NFLX",
@@ -82801,7 +82801,7 @@
         "dist_52w_high": -44.71,
         "dist_52w_low": 5.06,
         "days_since_52w_high": 244.0,
-        "market_cap_m": 246338
+        "market_cap_m": 252662
       },
       {
         "ticker": "NI",
@@ -82830,14 +82830,14 @@
         "dist_52w_high": -15.04,
         "dist_52w_low": 6.92,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 21048
+        "market_cap_m": 20467
       },
       {
         "ticker": "NKE",
         "name": "Nike, Inc.",
         "sector": "Consumer Discretionary",
         "industry": "Apparel, Accessories & Luxury Goods",
-        "size_bucket": "Large",
+        "size_bucket": "Mid",
         "beta_1y": 1.34,
         "ret_1m": -12.21,
         "ret_3m": -7.62,
@@ -82859,7 +82859,7 @@
         "dist_52w_high": -49.62,
         "dist_52w_low": 2.04,
         "days_since_52w_high": 365.0,
-        "market_cap_m": 50634
+        "market_cap_m": 47159
       },
       {
         "ticker": "NOC",
@@ -82888,7 +82888,7 @@
         "dist_52w_high": -29.12,
         "dist_52w_low": 14.97,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 81541
+        "market_cap_m": 79651
       },
       {
         "ticker": "NRG",
@@ -82917,7 +82917,7 @@
         "dist_52w_high": -43.6,
         "dist_52w_low": 28.86,
         "days_since_52w_high": 295.0,
-        "market_cap_m": 20630
+        "market_cap_m": 22504
       },
       {
         "ticker": "NSC",
@@ -82946,7 +82946,7 @@
         "dist_52w_high": -12.47,
         "dist_52w_low": 11.06,
         "days_since_52w_high": 114.0,
-        "market_cap_m": 72172
+        "market_cap_m": 71305
       },
       {
         "ticker": "NTAP",
@@ -82975,7 +82975,7 @@
         "dist_52w_high": -25.74,
         "dist_52w_low": 89.7,
         "days_since_52w_high": 65.0,
-        "market_cap_m": 33764
+        "market_cap_m": 38712
       },
       {
         "ticker": "NTRS",
@@ -83004,7 +83004,7 @@
         "dist_52w_high": -21.19,
         "dist_52w_low": 11.88,
         "days_since_52w_high": 121.0,
-        "market_cap_m": 28236
+        "market_cap_m": 28120
       },
       {
         "ticker": "NUE",
@@ -83033,7 +83033,7 @@
         "dist_52w_high": -12.24,
         "dist_52w_low": 55.44,
         "days_since_52w_high": 44.0,
-        "market_cap_m": 56895
+        "market_cap_m": 59984
       },
       {
         "ticker": "NVDA",
@@ -83062,7 +83062,7 @@
         "dist_52w_high": -48.47,
         "dist_52w_low": 3.41,
         "days_since_52w_high": 71.0,
-        "market_cap_m": 3032139
+        "market_cap_m": 3389280
       },
       {
         "ticker": "NVR",
@@ -83091,7 +83091,7 @@
         "dist_52w_high": -39.24,
         "dist_52w_low": 0.0,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 14165
+        "market_cap_m": 12851
       },
       {
         "ticker": "NWS",
@@ -83120,7 +83120,7 @@
         "dist_52w_high": -18.01,
         "dist_52w_low": 13.32,
         "days_since_52w_high": 111.0,
-        "market_cap_m": 15853
+        "market_cap_m": 15636
       },
       {
         "ticker": "NWSA",
@@ -83149,7 +83149,7 @@
         "dist_52w_high": -17.54,
         "dist_52w_low": 15.3,
         "days_since_52w_high": 111.0,
-        "market_cap_m": 14127
+        "market_cap_m": 13825
       },
       {
         "ticker": "NXPI",
@@ -83178,7 +83178,7 @@
         "dist_52w_high": -24.05,
         "dist_52w_low": 34.83,
         "days_since_52w_high": 204.0,
-        "market_cap_m": 63331
+        "market_cap_m": 68959
       },
       {
         "ticker": "ODFL",
@@ -83207,7 +83207,7 @@
         "dist_52w_high": -34.7,
         "dist_52w_low": 4.44,
         "days_since_52w_high": 190.0,
-        "market_cap_m": 34771
+        "market_cap_m": 34808
       },
       {
         "ticker": "ORLY",
@@ -83236,7 +83236,7 @@
         "dist_52w_high": -15.23,
         "dist_52w_low": 3.87,
         "days_since_52w_high": 322.0,
-        "market_cap_m": 72946
+        "market_cap_m": 69161
       },
       {
         "ticker": "OXY",
@@ -83265,7 +83265,7 @@
         "dist_52w_high": -27.02,
         "dist_52w_low": 24.79,
         "days_since_52w_high": 261.0,
-        "market_cap_m": 52574
+        "market_cap_m": 50135
       },
       {
         "ticker": "TAP",
@@ -83323,7 +83323,7 @@
         "dist_52w_high": -1.13,
         "dist_52w_low": 56.18,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 29258
+        "market_cap_m": 29904
       },
       {
         "ticker": "HOOD",
@@ -83352,7 +83352,7 @@
         "dist_52w_high": -48.2,
         "dist_52w_low": 3.91,
         "days_since_52w_high": 104.0,
-        "market_cap_m": 62314
+        "market_cap_m": 65862
       },
       {
         "ticker": "O",
@@ -83381,7 +83381,7 @@
         "dist_52w_high": -13.8,
         "dist_52w_low": 8.68,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 55719
+        "market_cap_m": 55291
       },
       {
         "ticker": "OKE",
@@ -83410,7 +83410,7 @@
         "dist_52w_high": -12.3,
         "dist_52w_low": 22.58,
         "days_since_52w_high": 99.0,
-        "market_cap_m": 58096
+        "market_cap_m": 56577
       },
       {
         "ticker": "OMC",
@@ -83439,7 +83439,7 @@
         "dist_52w_high": -10.36,
         "dist_52w_low": 27.75,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 25045
+        "market_cap_m": 23544
       },
       {
         "ticker": "ON",
@@ -83468,7 +83468,7 @@
         "dist_52w_high": -51.73,
         "dist_52w_low": 21.23,
         "days_since_52w_high": 196.0,
-        "market_cap_m": 24007
+        "market_cap_m": 27951
       },
       {
         "ticker": "ORCL",
@@ -83497,7 +83497,7 @@
         "dist_52w_high": -54.7,
         "dist_52w_low": 18.59,
         "days_since_52w_high": 198.0,
-        "market_cap_m": 301669
+        "market_cap_m": 378178
       },
       {
         "ticker": "OTIS",
@@ -83526,7 +83526,7 @@
         "dist_52w_high": -26.66,
         "dist_52w_low": 7.2,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 27305
+        "market_cap_m": 26151
       },
       {
         "ticker": "PANW",
@@ -83555,7 +83555,7 @@
         "dist_52w_high": -3.36,
         "dist_52w_low": 221.36,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 360518
+        "market_cap_m": 400196
       },
       {
         "ticker": "PAYX",
@@ -83584,7 +83584,7 @@
         "dist_52w_high": -15.87,
         "dist_52w_low": 25.2,
         "days_since_52w_high": 107.0,
-        "market_cap_m": 40112
+        "market_cap_m": 39090
       },
       {
         "ticker": "PCAR",
@@ -83613,7 +83613,7 @@
         "dist_52w_high": -25.43,
         "dist_52w_low": 1.4,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 56204
+        "market_cap_m": 54551
       },
       {
         "ticker": "PCG",
@@ -83642,7 +83642,7 @@
         "dist_52w_high": -24.27,
         "dist_52w_low": 21.25,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 30834
+        "market_cap_m": 32420
       },
       {
         "ticker": "PEG",
@@ -83671,7 +83671,7 @@
         "dist_52w_high": -16.68,
         "dist_52w_low": 7.98,
         "days_since_52w_high": 302.0,
-        "market_cap_m": 36741
+        "market_cap_m": 36626
       },
       {
         "ticker": "PEP",
@@ -83700,7 +83700,7 @@
         "dist_52w_high": -19.46,
         "dist_52w_low": 10.0,
         "days_since_52w_high": 313.0,
-        "market_cap_m": 182839
+        "market_cap_m": 189925
       },
       {
         "ticker": "PFE",
@@ -83729,7 +83729,7 @@
         "dist_52w_high": -16.45,
         "dist_52w_low": 7.73,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 159881
+        "market_cap_m": 146999
       },
       {
         "ticker": "PFG",
@@ -83758,7 +83758,7 @@
         "dist_52w_high": -22.02,
         "dist_52w_low": 8.63,
         "days_since_52w_high": 104.0,
-        "market_cap_m": 20836
+        "market_cap_m": 20339
       },
       {
         "ticker": "PG",
@@ -83787,7 +83787,7 @@
         "dist_52w_high": -2.43,
         "dist_52w_low": 27.0,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 402668
+        "market_cap_m": 403943
       },
       {
         "ticker": "PGR",
@@ -83816,7 +83816,7 @@
         "dist_52w_high": -6.68,
         "dist_52w_low": 17.21,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 131329
+        "market_cap_m": 130516
       },
       {
         "ticker": "PH",
@@ -83845,7 +83845,7 @@
         "dist_52w_high": -15.05,
         "dist_52w_low": 10.81,
         "days_since_52w_high": 131.0,
-        "market_cap_m": 116541
+        "market_cap_m": 118492
       },
       {
         "ticker": "PHM",
@@ -83874,7 +83874,7 @@
         "dist_52w_high": -19.37,
         "dist_52w_low": 4.89,
         "days_since_52w_high": 306.0,
-        "market_cap_m": 22770
+        "market_cap_m": 20979
       },
       {
         "ticker": "PKG",
@@ -83903,7 +83903,7 @@
         "dist_52w_high": -10.34,
         "dist_52w_low": 15.52,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 21264
+        "market_cap_m": 20368
       },
       {
         "ticker": "PLD",
@@ -83932,7 +83932,7 @@
         "dist_52w_high": -16.26,
         "dist_52w_low": 2.58,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 118377
+        "market_cap_m": 122483
       },
       {
         "ticker": "PLTR",
@@ -83961,7 +83961,7 @@
         "dist_52w_high": -12.48,
         "dist_52w_low": 70.56,
         "days_since_52w_high": 68.0,
-        "market_cap_m": 435806
+        "market_cap_m": 492164
       },
       {
         "ticker": "PM",
@@ -83990,7 +83990,7 @@
         "dist_52w_high": -16.17,
         "dist_52w_low": 15.57,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 283535
+        "market_cap_m": 282023
       },
       {
         "ticker": "PNC",
@@ -84019,7 +84019,7 @@
         "dist_52w_high": -25.49,
         "dist_52w_low": 0.56,
         "days_since_52w_high": 124.0,
-        "market_cap_m": 79653
+        "market_cap_m": 78995
       },
       {
         "ticker": "PNR",
@@ -84048,7 +84048,7 @@
         "dist_52w_high": -39.85,
         "dist_52w_low": 24.31,
         "days_since_52w_high": 324.0,
-        "market_cap_m": 10890
+        "market_cap_m": 10328
       },
       {
         "ticker": "PNW",
@@ -84077,7 +84077,7 @@
         "dist_52w_high": -9.75,
         "dist_52w_low": 14.18,
         "days_since_52w_high": 167.0,
-        "market_cap_m": 12064
+        "market_cap_m": 11949
       },
       {
         "ticker": "POOL",
@@ -84135,7 +84135,7 @@
         "dist_52w_high": -13.46,
         "dist_52w_low": 16.44,
         "days_since_52w_high": 307.0,
-        "market_cap_m": 26097
+        "market_cap_m": 25607
       },
       {
         "ticker": "PPL",
@@ -84164,7 +84164,7 @@
         "dist_52w_high": -18.54,
         "dist_52w_low": 1.44,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 25383
+        "market_cap_m": 24713
       },
       {
         "ticker": "PRU",
@@ -84193,7 +84193,7 @@
         "dist_52w_high": -17.82,
         "dist_52w_low": 13.12,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 37414
+        "market_cap_m": 36924
       },
       {
         "ticker": "PSA",
@@ -84222,7 +84222,7 @@
         "dist_52w_high": -5.75,
         "dist_52w_low": 26.27,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 61757
+        "market_cap_m": 60547
       },
       {
         "ticker": "PSKY",
@@ -84280,7 +84280,7 @@
         "dist_52w_high": -20.96,
         "dist_52w_low": 85.45,
         "days_since_52w_high": 63.0,
-        "market_cap_m": 95970
+        "market_cap_m": 96141
       },
       {
         "ticker": "PTC",
@@ -84309,7 +84309,7 @@
         "dist_52w_high": -0.21,
         "dist_52w_low": 74.92,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 21389
+        "market_cap_m": 21358
       },
       {
         "ticker": "PWR",
@@ -84338,7 +84338,7 @@
         "dist_52w_high": -22.82,
         "dist_52w_low": 46.7,
         "days_since_52w_high": 224.0,
-        "market_cap_m": 90191
+        "market_cap_m": 99147
       },
       {
         "ticker": "PYPL",
@@ -84367,7 +84367,7 @@
         "dist_52w_high": -13.85,
         "dist_52w_low": 37.75,
         "days_since_52w_high": 118.0,
-        "market_cap_m": 45321
+        "market_cap_m": 45994
       },
       {
         "ticker": "Q",
@@ -84396,7 +84396,7 @@
         "dist_52w_high": -37.31,
         "dist_52w_low": 44.48,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 21611
+        "market_cap_m": 24184
       },
       {
         "ticker": "QCOM",
@@ -84425,7 +84425,7 @@
         "dist_52w_high": -37.14,
         "dist_52w_low": 26.71,
         "days_since_52w_high": 201.0,
-        "market_cap_m": 162597
+        "market_cap_m": 180670
       },
       {
         "ticker": "REG",
@@ -84454,7 +84454,7 @@
         "dist_52w_high": -12.06,
         "dist_52w_low": 9.32,
         "days_since_52w_high": 152.0,
-        "market_cap_m": 13641
+        "market_cap_m": 13317
       },
       {
         "ticker": "REGN",
@@ -84483,7 +84483,7 @@
         "dist_52w_high": -3.58,
         "dist_52w_low": 70.23,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 107131
+        "market_cap_m": 106541
       },
       {
         "ticker": "RF",
@@ -84512,7 +84512,7 @@
         "dist_52w_high": -27.38,
         "dist_52w_low": 0.77,
         "days_since_52w_high": 153.0,
-        "market_cap_m": 21221
+        "market_cap_m": 20483
       },
       {
         "ticker": "RJF",
@@ -84541,7 +84541,7 @@
         "dist_52w_high": -18.68,
         "dist_52w_low": 4.96,
         "days_since_52w_high": 126.0,
-        "market_cap_m": 29436
+        "market_cap_m": 28975
       },
       {
         "ticker": "RL",
@@ -84570,7 +84570,7 @@
         "dist_52w_high": -7.23,
         "dist_52w_low": 19.54,
         "days_since_52w_high": 175.0,
-        "market_cap_m": 22566
+        "market_cap_m": 23129
       },
       {
         "ticker": "RMD",
@@ -84599,7 +84599,7 @@
         "dist_52w_high": -13.77,
         "dist_52w_low": 29.87,
         "days_since_52w_high": 310.0,
-        "market_cap_m": 32538
+        "market_cap_m": 33873
       },
       {
         "ticker": "ROK",
@@ -84628,7 +84628,7 @@
         "dist_52w_high": -23.18,
         "dist_52w_low": 9.13,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 42188
+        "market_cap_m": 43700
       },
       {
         "ticker": "ROL",
@@ -84657,7 +84657,7 @@
         "dist_52w_high": -44.65,
         "dist_52w_low": 21.93,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 17430
+        "market_cap_m": 17788
       },
       {
         "ticker": "RSG",
@@ -84686,7 +84686,7 @@
         "dist_52w_high": -5.47,
         "dist_52w_low": 22.18,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 75118
+        "market_cap_m": 73954
       },
       {
         "ticker": "RTX",
@@ -84715,7 +84715,7 @@
         "dist_52w_high": -12.81,
         "dist_52w_low": 14.86,
         "days_since_52w_high": 120.0,
-        "market_cap_m": 276257
+        "market_cap_m": 272182
       },
       {
         "ticker": "RVTY",
@@ -84744,7 +84744,7 @@
         "dist_52w_high": -5.8,
         "dist_52w_low": 89.84,
         "days_since_52w_high": 48.0,
-        "market_cap_m": 16469
+        "market_cap_m": 17645
       },
       {
         "ticker": "CRM",
@@ -84753,14 +84753,14 @@
         "industry": "Application Software",
         "size_bucket": "Large",
         "beta_1y": 0.78,
-        "ret_1m": -27.03,
-        "ret_3m": -35.45,
-        "ret_6m": 1.13,
-        "ret_ytd": -38.03,
-        "ret_1y": -38.17,
-        "ret_3y": -36.9,
-        "ret_5y": -40.27,
-        "vol_1y": 47.77,
+        "ret_1m": -27.23,
+        "ret_3m": -35.63,
+        "ret_6m": 0.85,
+        "ret_ytd": -38.21,
+        "ret_1y": -38.34,
+        "ret_3y": -37.08,
+        "ret_5y": -40.44,
+        "vol_1y": 47.79,
         "vol_3y": 39.46,
         "sharpe_1y": -0.8,
         "sharpe_3y": -0.36,
@@ -84770,10 +84770,10 @@
         "calmar_3y": -0.24,
         "high_52w": 265.57,
         "low_52w": 150.12,
-        "dist_52w_high": -40.97,
-        "dist_52w_low": 4.43,
+        "dist_52w_high": -41.13,
+        "dist_52w_low": 4.14,
         "days_since_52w_high": 352.0,
-        "market_cap_m": 134858
+        "market_cap_m": 125497
       },
       {
         "ticker": "LUV",
@@ -84782,16 +84782,16 @@
         "industry": "Passenger Airlines",
         "size_bucket": "Mid",
         "beta_1y": 1.87,
-        "ret_1m": -11.22,
-        "ret_3m": 2.21,
-        "ret_6m": -11.64,
-        "ret_ytd": 0.26,
-        "ret_1y": -0.32,
-        "ret_3y": 48.46,
-        "ret_5y": -1.69,
-        "vol_1y": 44.31,
-        "vol_3y": 41.45,
-        "sharpe_1y": -0.01,
+        "ret_1m": -11.61,
+        "ret_3m": 1.76,
+        "ret_6m": -12.02,
+        "ret_ytd": -0.18,
+        "ret_1y": -0.75,
+        "ret_3y": 47.82,
+        "ret_5y": -2.12,
+        "vol_1y": 44.25,
+        "vol_3y": 41.43,
+        "sharpe_1y": -0.02,
         "sharpe_3y": 0.34,
         "maxdd_1y": -33.49,
         "maxdd_3y": -33.49,
@@ -84799,10 +84799,10 @@
         "calmar_3y": 0.42,
         "high_52w": 54.56,
         "low_52w": 36.29,
-        "dist_52w_high": -24.44,
-        "dist_52w_low": 13.61,
+        "dist_52w_high": -24.77,
+        "dist_52w_low": 13.12,
         "days_since_52w_high": 301.0,
-        "market_cap_m": 20044
+        "market_cap_m": 20651
       },
       {
         "ticker": "NOW",
@@ -84831,7 +84831,7 @@
         "dist_52w_high": -52.25,
         "dist_52w_low": 0.48,
         "days_since_52w_high": 54.0,
-        "market_cap_m": 82981
+        "market_cap_m": 82504
       },
       {
         "ticker": "RCL",
@@ -84860,7 +84860,7 @@
         "dist_52w_high": -11.56,
         "dist_52w_low": 32.94,
         "days_since_52w_high": 310.0,
-        "market_cap_m": 87321
+        "market_cap_m": 86990
       },
       {
         "ticker": "ROP",
@@ -84889,7 +84889,7 @@
         "dist_52w_high": -9.59,
         "dist_52w_low": 41.5,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 46801
+        "market_cap_m": 45100
       },
       {
         "ticker": "ROST",
@@ -84918,7 +84918,7 @@
         "dist_52w_high": -22.43,
         "dist_52w_low": 10.14,
         "days_since_52w_high": 131.0,
-        "market_cap_m": 60415
+        "market_cap_m": 63383
       },
       {
         "ticker": "SBAC",
@@ -84947,7 +84947,7 @@
         "dist_52w_high": -17.75,
         "dist_52w_low": 16.46,
         "days_since_52w_high": 250.0,
-        "market_cap_m": 18812
+        "market_cap_m": 19653
       },
       {
         "ticker": "SBUX",
@@ -84976,7 +84976,7 @@
         "dist_52w_high": -8.54,
         "dist_52w_low": 20.75,
         "days_since_52w_high": 14.0,
-        "market_cap_m": 118787
+        "market_cap_m": 119574
       },
       {
         "ticker": "SHW",
@@ -85005,7 +85005,7 @@
         "dist_52w_high": -9.91,
         "dist_52w_low": 14.32,
         "days_since_52w_high": 307.0,
-        "market_cap_m": 83275
+        "market_cap_m": 82326
       },
       {
         "ticker": "SJM",
@@ -85034,7 +85034,7 @@
         "dist_52w_high": -8.68,
         "dist_52w_low": 38.88,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 14134
+        "market_cap_m": 13423
       },
       {
         "ticker": "SLB",
@@ -85063,7 +85063,7 @@
         "dist_52w_high": -29.92,
         "dist_52w_low": 12.06,
         "days_since_52w_high": 107.0,
-        "market_cap_m": 68753
+        "market_cap_m": 66156
       },
       {
         "ticker": "SMCI",
@@ -85092,7 +85092,7 @@
         "dist_52w_high": -54.08,
         "dist_52w_low": 12.23,
         "days_since_52w_high": 197.0,
-        "market_cap_m": 14747
+        "market_cap_m": 17179
       },
       {
         "ticker": "SNA",
@@ -85121,7 +85121,7 @@
         "dist_52w_high": -20.07,
         "dist_52w_low": 0.27,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 17793
+        "market_cap_m": 17568
       },
       {
         "ticker": "SNDK",
@@ -85150,7 +85150,7 @@
         "dist_52w_high": -68.48,
         "dist_52w_low": 264.63,
         "days_since_52w_high": 174.0,
-        "market_cap_m": 97246
+        "market_cap_m": 105089
       },
       {
         "ticker": "SNPS",
@@ -85179,7 +85179,7 @@
         "dist_52w_high": -15.61,
         "dist_52w_low": 22.69,
         "days_since_52w_high": 204.0,
-        "market_cap_m": 84283
+        "market_cap_m": 91620
       },
       {
         "ticker": "SO",
@@ -85208,7 +85208,7 @@
         "dist_52w_high": -8.45,
         "dist_52w_low": 10.19,
         "days_since_52w_high": 275.0,
-        "market_cap_m": 109359
+        "market_cap_m": 106856
       },
       {
         "ticker": "SOLV",
@@ -85237,7 +85237,7 @@
         "dist_52w_high": -6.04,
         "dist_52w_low": 39.0,
         "days_since_52w_high": 104.0,
-        "market_cap_m": 14307
+        "market_cap_m": 15051
       },
       {
         "ticker": "SPG",
@@ -85266,7 +85266,7 @@
         "dist_52w_high": -7.57,
         "dist_52w_low": 22.73,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 72930
+        "market_cap_m": 71476
       },
       {
         "ticker": "SPGI",
@@ -85295,7 +85295,7 @@
         "dist_52w_high": -17.77,
         "dist_52w_low": 19.9,
         "days_since_52w_high": 334.0,
-        "market_cap_m": 133531
+        "market_cap_m": 133740
       },
       {
         "ticker": "SRE",
@@ -85324,7 +85324,7 @@
         "dist_52w_high": -22.43,
         "dist_52w_low": 1.6,
         "days_since_52w_high": 251.0,
-        "market_cap_m": 51603
+        "market_cap_m": 51021
       },
       {
         "ticker": "STE",
@@ -85353,7 +85353,7 @@
         "dist_52w_high": -6.75,
         "dist_52w_low": 25.31,
         "days_since_52w_high": 334.0,
-        "market_cap_m": 24194
+        "market_cap_m": 24154
       },
       {
         "ticker": "STLD",
@@ -85382,7 +85382,7 @@
         "dist_52w_high": -26.02,
         "dist_52w_low": 27.99,
         "days_since_52w_high": 187.0,
-        "market_cap_m": 30284
+        "market_cap_m": 30436
       },
       {
         "ticker": "STT",
@@ -85411,7 +85411,7 @@
         "dist_52w_high": -22.44,
         "dist_52w_low": 26.17,
         "days_since_52w_high": 103.0,
-        "market_cap_m": 42330
+        "market_cap_m": 42085
       },
       {
         "ticker": "STX",
@@ -85440,7 +85440,7 @@
         "dist_52w_high": -48.09,
         "dist_52w_low": 106.45,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 115830
+        "market_cap_m": 140852
       },
       {
         "ticker": "SW",
@@ -85469,7 +85469,7 @@
         "dist_52w_high": -27.74,
         "dist_52w_low": 5.17,
         "days_since_52w_high": 301.0,
-        "market_cap_m": 19953
+        "market_cap_m": 20011
       },
       {
         "ticker": "SWK",
@@ -85498,7 +85498,7 @@
         "dist_52w_high": -18.33,
         "dist_52w_low": 43.85,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 14893
+        "market_cap_m": 14791
       },
       {
         "ticker": "SWKS",
@@ -85527,7 +85527,7 @@
         "dist_52w_high": -13.7,
         "dist_52w_low": 50.32,
         "days_since_52w_high": 84.0,
-        "market_cap_m": 17710
+        "market_cap_m": 19028
       },
       {
         "ticker": "SYF",
@@ -85556,7 +85556,7 @@
         "dist_52w_high": -31.84,
         "dist_52w_low": 1.2,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 19718
+        "market_cap_m": 19475
       },
       {
         "ticker": "SYK",
@@ -85585,7 +85585,7 @@
         "dist_52w_high": -24.64,
         "dist_52w_low": 8.29,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 112292
+        "market_cap_m": 110534
       },
       {
         "ticker": "SYY",
@@ -85614,7 +85614,7 @@
         "dist_52w_high": -16.37,
         "dist_52w_low": 10.02,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 38963
+        "market_cap_m": 38722
       },
       {
         "ticker": "TDG",
@@ -85643,7 +85643,7 @@
         "dist_52w_high": -14.76,
         "dist_52w_low": 14.87,
         "days_since_52w_high": 334.0,
-        "market_cap_m": 68877
+        "market_cap_m": 69247
       },
       {
         "ticker": "TDY",
@@ -85672,7 +85672,7 @@
         "dist_52w_high": -6.82,
         "dist_52w_low": 28.11,
         "days_since_52w_high": 131.0,
-        "market_cap_m": 29739
+        "market_cap_m": 30660
       },
       {
         "ticker": "TEL",
@@ -85701,7 +85701,7 @@
         "dist_52w_high": -17.56,
         "dist_52w_low": 4.53,
         "days_since_52w_high": 240.0,
-        "market_cap_m": 57044
+        "market_cap_m": 61467
       },
       {
         "ticker": "TER",
@@ -85730,7 +85730,7 @@
         "dist_52w_high": -50.87,
         "dist_52w_low": 28.39,
         "days_since_52w_high": 169.0,
-        "market_cap_m": 33011
+        "market_cap_m": 38326
       },
       {
         "ticker": "TGT",
@@ -85759,7 +85759,7 @@
         "dist_52w_high": -9.14,
         "dist_52w_low": 73.94,
         "days_since_52w_high": 9.0,
-        "market_cap_m": 74698
+        "market_cap_m": 75531
       },
       {
         "ticker": "TJX",
@@ -85788,7 +85788,7 @@
         "dist_52w_high": -16.98,
         "dist_52w_low": 13.82,
         "days_since_52w_high": 187.0,
-        "market_cap_m": 145532
+        "market_cap_m": 153191
       },
       {
         "ticker": "TKO",
@@ -85817,7 +85817,7 @@
         "dist_52w_high": -1.24,
         "dist_52w_low": 29.24,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 15094
+        "market_cap_m": 15421
       },
       {
         "ticker": "TMO",
@@ -85846,7 +85846,7 @@
         "dist_52w_high": -3.21,
         "dist_52w_low": 59.34,
         "days_since_52w_high": 37.0,
-        "market_cap_m": 249683
+        "market_cap_m": 263952
       },
       {
         "ticker": "TMUS",
@@ -85875,7 +85875,7 @@
         "dist_52w_high": -30.46,
         "dist_52w_low": 5.14,
         "days_since_52w_high": 285.0,
-        "market_cap_m": 170998
+        "market_cap_m": 174738
       },
       {
         "ticker": "TPL",
@@ -85904,7 +85904,7 @@
         "dist_52w_high": -51.74,
         "dist_52w_low": 3.61,
         "days_since_52w_high": 282.0,
-        "market_cap_m": 18470
+        "market_cap_m": 18829
       },
       {
         "ticker": "TPR",
@@ -85933,7 +85933,7 @@
         "dist_52w_high": -27.77,
         "dist_52w_low": 7.84,
         "days_since_52w_high": 128.0,
-        "market_cap_m": 23576
+        "market_cap_m": 23804
       },
       {
         "ticker": "TRGP",
@@ -85962,7 +85962,7 @@
         "dist_52w_high": -7.77,
         "dist_52w_low": 67.26,
         "days_since_52w_high": 47.0,
-        "market_cap_m": 65969
+        "market_cap_m": 65553
       },
       {
         "ticker": "TROW",
@@ -85991,7 +85991,7 @@
         "dist_52w_high": -24.31,
         "dist_52w_low": 6.86,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 20786
+        "market_cap_m": 20080
       },
       {
         "ticker": "TSCO",
@@ -86020,7 +86020,7 @@
         "dist_52w_high": -37.73,
         "dist_52w_low": 18.57,
         "days_since_52w_high": 323.0,
-        "market_cap_m": 17948
+        "market_cap_m": 18389
       },
       {
         "ticker": "TSLA",
@@ -86049,7 +86049,7 @@
         "dist_52w_high": -25.79,
         "dist_52w_low": 21.87,
         "days_since_52w_high": 365.0,
-        "market_cap_m": 1375046
+        "market_cap_m": 1554738
       },
       {
         "ticker": "TT",
@@ -86078,7 +86078,7 @@
         "dist_52w_high": -22.56,
         "dist_52w_low": 3.82,
         "days_since_52w_high": 174.0,
-        "market_cap_m": 86448
+        "market_cap_m": 86748
       },
       {
         "ticker": "TTD",
@@ -86136,7 +86136,7 @@
         "dist_52w_high": -21.99,
         "dist_52w_low": 6.27,
         "days_since_52w_high": 163.0,
-        "market_cap_m": 42273
+        "market_cap_m": 39317
       },
       {
         "ticker": "TXN",
@@ -86165,7 +86165,7 @@
         "dist_52w_high": -17.76,
         "dist_52w_low": 58.54,
         "days_since_52w_high": 177.0,
-        "market_cap_m": 246526
+        "market_cap_m": 274040
       },
       {
         "ticker": "TXT",
@@ -86194,7 +86194,7 @@
         "dist_52w_high": -24.08,
         "dist_52w_low": 4.74,
         "days_since_52w_high": 299.0,
-        "market_cap_m": 13699
+        "market_cap_m": 13325
       },
       {
         "ticker": "DIS",
@@ -86223,7 +86223,7 @@
         "dist_52w_high": -5.2,
         "dist_52w_low": 36.59,
         "days_since_52w_high": 7.0,
-        "market_cap_m": 226160
+        "market_cap_m": 220541
       },
       {
         "ticker": "GWW",
@@ -86252,7 +86252,7 @@
         "dist_52w_high": -7.26,
         "dist_52w_low": 39.09,
         "days_since_52w_high": 34.0,
-        "market_cap_m": 66881
+        "market_cap_m": 66815
       },
       {
         "ticker": "TFC",
@@ -86281,7 +86281,7 @@
         "dist_52w_high": -26.14,
         "dist_52w_low": 1.34,
         "days_since_52w_high": 313.0,
-        "market_cap_m": 51451
+        "market_cap_m": 50456
       },
       {
         "ticker": "TRMB",
@@ -86310,7 +86310,7 @@
         "dist_52w_high": -32.3,
         "dist_52w_low": 13.53,
         "days_since_52w_high": 359.0,
-        "market_cap_m": 12196
+        "market_cap_m": 12927
       },
       {
         "ticker": "TRV",
@@ -86339,7 +86339,7 @@
         "dist_52w_high": -9.11,
         "dist_52w_low": 38.57,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 80093
+        "market_cap_m": 77935
       },
       {
         "ticker": "TSN",
@@ -86368,7 +86368,7 @@
         "dist_52w_high": -7.88,
         "dist_52w_low": 25.48,
         "days_since_52w_high": 226.0,
-        "market_cap_m": 21805
+        "market_cap_m": 21572
       },
       {
         "ticker": "TYL",
@@ -86397,7 +86397,7 @@
         "dist_52w_high": -13.33,
         "dist_52w_low": 46.39,
         "days_since_52w_high": 359.0,
-        "market_cap_m": 16645
+        "market_cap_m": 16214
       },
       {
         "ticker": "UAL",
@@ -86426,7 +86426,7 @@
         "dist_52w_high": -23.04,
         "dist_52w_low": 22.93,
         "days_since_52w_high": 173.0,
-        "market_cap_m": 33188
+        "market_cap_m": 34705
       },
       {
         "ticker": "UBER",
@@ -86455,7 +86455,7 @@
         "dist_52w_high": -33.44,
         "dist_52w_low": 1.2,
         "days_since_52w_high": 342.0,
-        "market_cap_m": 123637
+        "market_cap_m": 122167
       },
       {
         "ticker": "UDR",
@@ -86484,7 +86484,7 @@
         "dist_52w_high": -10.14,
         "dist_52w_low": 11.75,
         "days_since_52w_high": 162.0,
-        "market_cap_m": 11522
+        "market_cap_m": 11747
       },
       {
         "ticker": "UHS",
@@ -86513,7 +86513,7 @@
         "dist_52w_high": -22.25,
         "dist_52w_low": 29.45,
         "days_since_52w_high": 301.0,
-        "market_cap_m": 10279
+        "market_cap_m": 10801
       },
       {
         "ticker": "ULTA",
@@ -86542,7 +86542,7 @@
         "dist_52w_high": -12.5,
         "dist_52w_low": 37.21,
         "days_since_52w_high": 302.0,
-        "market_cap_m": 26726
+        "market_cap_m": 26677
       },
       {
         "ticker": "UNH",
@@ -86571,7 +86571,7 @@
         "dist_52w_high": -22.34,
         "dist_52w_low": 30.83,
         "days_since_52w_high": 148.0,
-        "market_cap_m": 310042
+        "market_cap_m": 311171
       },
       {
         "ticker": "UNP",
@@ -86600,7 +86600,7 @@
         "dist_52w_high": -11.23,
         "dist_52w_low": 25.04,
         "days_since_52w_high": 112.0,
-        "market_cap_m": 169112
+        "market_cap_m": 167531
       },
       {
         "ticker": "UPS",
@@ -86629,7 +86629,7 @@
         "dist_52w_high": -9.6,
         "dist_52w_low": 16.99,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 93006
+        "market_cap_m": 93576
       },
       {
         "ticker": "URI",
@@ -86658,7 +86658,7 @@
         "dist_52w_high": -13.62,
         "dist_52w_low": 45.73,
         "days_since_52w_high": 48.0,
-        "market_cap_m": 64939
+        "market_cap_m": 68337
       },
       {
         "ticker": "USB",
@@ -86687,7 +86687,7 @@
         "dist_52w_high": -22.44,
         "dist_52w_low": 0.81,
         "days_since_52w_high": 124.0,
-        "market_cap_m": 83240
+        "market_cap_m": 81650
       },
       {
         "ticker": "V",
@@ -86716,7 +86716,7 @@
         "dist_52w_high": -4.72,
         "dist_52w_low": 41.77,
         "days_since_52w_high": 7.0,
-        "market_cap_m": 802599
+        "market_cap_m": 798312
       },
       {
         "ticker": "VICI",
@@ -86745,7 +86745,7 @@
         "dist_52w_high": -22.07,
         "dist_52w_low": 3.33,
         "days_since_52w_high": 289.0,
-        "market_cap_m": 26294
+        "market_cap_m": 25853
       },
       {
         "ticker": "VLO",
@@ -86774,7 +86774,7 @@
         "dist_52w_high": -27.47,
         "dist_52w_low": 107.19,
         "days_since_52w_high": 63.0,
-        "market_cap_m": 96229
+        "market_cap_m": 99662
       },
       {
         "ticker": "VLTO",
@@ -86803,7 +86803,7 @@
         "dist_52w_high": -4.76,
         "dist_52w_low": 39.37,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 28088
+        "market_cap_m": 28071
       },
       {
         "ticker": "VMC",
@@ -86832,7 +86832,7 @@
         "dist_52w_high": -15.55,
         "dist_52w_low": 15.63,
         "days_since_52w_high": 309.0,
-        "market_cap_m": 36067
+        "market_cap_m": 35480
       },
       {
         "ticker": "VRSK",
@@ -86861,7 +86861,7 @@
         "dist_52w_high": -7.78,
         "dist_52w_low": 31.89,
         "days_since_52w_high": 341.0,
-        "market_cap_m": 27106
+        "market_cap_m": 26544
       },
       {
         "ticker": "VRSN",
@@ -86890,7 +86890,7 @@
         "dist_52w_high": -2.87,
         "dist_52w_low": 54.96,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 28881
+        "market_cap_m": 29661
       },
       {
         "ticker": "VRT",
@@ -86919,7 +86919,7 @@
         "dist_52w_high": -51.86,
         "dist_52w_low": 20.92,
         "days_since_52w_high": 216.0,
-        "market_cap_m": 65637
+        "market_cap_m": 73858
       },
       {
         "ticker": "VRTX",
@@ -86948,7 +86948,7 @@
         "dist_52w_high": -8.36,
         "dist_52w_low": 22.14,
         "days_since_52w_high": 21.0,
-        "market_cap_m": 133001
+        "market_cap_m": 133097
       },
       {
         "ticker": "VST",
@@ -86977,7 +86977,7 @@
         "dist_52w_high": -27.6,
         "dist_52w_low": 15.4,
         "days_since_52w_high": 335.0,
-        "market_cap_m": 44671
+        "market_cap_m": 47468
       },
       {
         "ticker": "VTR",
@@ -87006,7 +87006,7 @@
         "dist_52w_high": -12.16,
         "dist_52w_low": 18.66,
         "days_since_52w_high": 145.0,
-        "market_cap_m": 46615
+        "market_cap_m": 47440
       },
       {
         "ticker": "VTRS",
@@ -87035,7 +87035,7 @@
         "dist_52w_high": -8.4,
         "dist_52w_low": 69.76,
         "days_since_52w_high": 35.0,
-        "market_cap_m": 22138
+        "market_cap_m": 22631
       },
       {
         "ticker": "VZ",
@@ -87064,7 +87064,7 @@
         "dist_52w_high": -7.04,
         "dist_52w_low": 24.77,
         "days_since_52w_high": 92.0,
-        "market_cap_m": 198982
+        "market_cap_m": 207686
       },
       {
         "ticker": "WAB",
@@ -87093,7 +87093,7 @@
         "dist_52w_high": -9.14,
         "dist_52w_low": 31.17,
         "days_since_52w_high": 141.0,
-        "market_cap_m": 47290
+        "market_cap_m": 47424
       },
       {
         "ticker": "WAT",
@@ -87122,7 +87122,7 @@
         "dist_52w_high": -1.26,
         "dist_52w_low": 69.53,
         "days_since_52w_high": 12.0,
-        "market_cap_m": 44841
+        "market_cap_m": 47500
       },
       {
         "ticker": "WBD",
@@ -87180,7 +87180,7 @@
         "dist_52w_high": -27.36,
         "dist_52w_low": 42.5,
         "days_since_52w_high": 355.0,
-        "market_cap_m": 39591
+        "market_cap_m": 39034
       },
       {
         "ticker": "WDC",
@@ -87209,7 +87209,7 @@
         "dist_52w_high": -53.39,
         "dist_52w_low": 109.29,
         "days_since_52w_high": 181.0,
-        "market_cap_m": 111077
+        "market_cap_m": 136665
       },
       {
         "ticker": "WEC",
@@ -87238,7 +87238,7 @@
         "dist_52w_high": -5.32,
         "dist_52w_low": 12.11,
         "days_since_52w_high": 13.0,
-        "market_cap_m": 38653
+        "market_cap_m": 37712
       },
       {
         "ticker": "WELL",
@@ -87267,7 +87267,7 @@
         "dist_52w_high": -0.52,
         "dist_52w_low": 39.62,
         "days_since_52w_high": 9.0,
-        "market_cap_m": 183960
+        "market_cap_m": 185948
       },
       {
         "ticker": "WFC",
@@ -87296,7 +87296,7 @@
         "dist_52w_high": -22.6,
         "dist_52w_low": 1.38,
         "days_since_52w_high": 344.0,
-        "market_cap_m": 230572
+        "market_cap_m": 235345
       },
       {
         "ticker": "WM",
@@ -87325,7 +87325,7 @@
         "dist_52w_high": -5.24,
         "dist_52w_low": 16.06,
         "days_since_52w_high": 21.0,
-        "market_cap_m": 96407
+        "market_cap_m": 93989
       },
       {
         "ticker": "WMB",
@@ -87354,7 +87354,7 @@
         "dist_52w_high": -13.35,
         "dist_52w_low": 18.94,
         "days_since_52w_high": 211.0,
-        "market_cap_m": 88989
+        "market_cap_m": 90152
       },
       {
         "ticker": "WMT",
@@ -87383,7 +87383,7 @@
         "dist_52w_high": -11.01,
         "dist_52w_low": 16.37,
         "days_since_52w_high": 211.0,
-        "market_cap_m": 986800
+        "market_cap_m": 964311
       },
       {
         "ticker": "WRB",
@@ -87412,7 +87412,7 @@
         "dist_52w_high": -9.69,
         "dist_52w_low": 12.76,
         "days_since_52w_high": 21.0,
-        "market_cap_m": 28101
+        "market_cap_m": 26905
       },
       {
         "ticker": "WSM",
@@ -87441,7 +87441,7 @@
         "dist_52w_high": -32.5,
         "dist_52w_low": 8.1,
         "days_since_52w_high": 42.0,
-        "market_cap_m": 21442
+        "market_cap_m": 21325
       },
       {
         "ticker": "WST",
@@ -87470,7 +87470,7 @@
         "dist_52w_high": -8.67,
         "dist_52w_low": 65.21,
         "days_since_52w_high": 30.0,
-        "market_cap_m": 25427
+        "market_cap_m": 26250
       },
       {
         "ticker": "WTW",
@@ -87499,7 +87499,7 @@
         "dist_52w_high": -5.02,
         "dist_52w_low": 41.25,
         "days_since_52w_high": 8.0,
-        "market_cap_m": 31957
+        "market_cap_m": 31826
       },
       {
         "ticker": "WY",
@@ -87528,7 +87528,7 @@
         "dist_52w_high": -28.24,
         "dist_52w_low": 4.39,
         "days_since_52w_high": 308.0,
-        "market_cap_m": 14356
+        "market_cap_m": 13672
       },
       {
         "ticker": "WYNN",
@@ -87557,7 +87557,7 @@
         "dist_52w_high": -37.8,
         "dist_52w_low": 11.25,
         "days_since_52w_high": 362.0,
-        "market_cap_m": 8559
+        "market_cap_m": 8386
       },
       {
         "ticker": "XEL",
@@ -87586,7 +87586,7 @@
         "dist_52w_high": -7.92,
         "dist_52w_low": 10.53,
         "days_since_52w_high": 295.0,
-        "market_cap_m": 50002
+        "market_cap_m": 50041
       },
       {
         "ticker": "XYL",
@@ -87615,7 +87615,7 @@
         "dist_52w_high": -37.66,
         "dist_52w_low": 2.9,
         "days_since_52w_high": 334.0,
-        "market_cap_m": 22037
+        "market_cap_m": 21690
       },
       {
         "ticker": "YUM",
@@ -87644,7 +87644,7 @@
         "dist_52w_high": -3.23,
         "dist_52w_low": 21.54,
         "days_since_52w_high": 2.0,
-        "market_cap_m": 45057
+        "market_cap_m": 44437
       },
       {
         "ticker": "ZBH",
@@ -87673,7 +87673,7 @@
         "dist_52w_high": -5.69,
         "dist_52w_low": 30.87,
         "days_since_52w_high": 19.0,
-        "market_cap_m": 19790
+        "market_cap_m": 19626
       },
       {
         "ticker": "ZBRA",
@@ -87702,7 +87702,7 @@
         "dist_52w_high": -20.55,
         "dist_52w_low": 55.87,
         "days_since_52w_high": 56.0,
-        "market_cap_m": 14401
+        "market_cap_m": 15482
       },
       {
         "ticker": "ZTS",
@@ -87731,7 +87731,7 @@
         "dist_52w_high": -41.49,
         "dist_52w_low": 10.52,
         "days_since_52w_high": 292.0,
-        "market_cap_m": 33245
+        "market_cap_m": 32639
       },
       {
         "ticker": "VEEV",
@@ -87760,7 +87760,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 44282
+        "market_cap_m": 44304
       },
       {
         "ticker": "BNY",
@@ -87789,7 +87789,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 94105
+        "market_cap_m": 94616
       },
       {
         "ticker": "FDXF",
@@ -87818,7 +87818,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 17629
+        "market_cap_m": 18095
       },
       {
         "ticker": "FLEX",
@@ -87847,7 +87847,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 24617
+        "market_cap_m": 32812
       },
       {
         "ticker": "MRVL",
@@ -87876,7 +87876,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 130650
+        "market_cap_m": 157676
       },
       {
         "ticker": "ECHO",
@@ -87905,7 +87905,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 27407
+        "market_cap_m": 29691
       },
       {
         "ticker": "HONA",
@@ -87934,7 +87934,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 51873
+        "market_cap_m": 54330
       },
       {
         "ticker": "FERG",
@@ -87963,7 +87963,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 47318
+        "market_cap_m": 46346
       },
       {
         "ticker": "RDDT",
@@ -87992,7 +87992,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 18058
+        "market_cap_m": 20823
       },
       {
         "ticker": "VMRK",
@@ -88021,7 +88021,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 50951
+        "market_cap_m": 50920
       },
       {
         "ticker": "BE",
@@ -88050,7 +88050,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 53310
+        "market_cap_m": 62936
       },
       {
         "ticker": "ILMN",
@@ -88079,7 +88079,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 30482
+        "market_cap_m": 35301
       },
       {
         "ticker": "P",
@@ -88108,7 +88108,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 36348
+        "market_cap_m": 44725
       },
       {
         "ticker": "SKYD",
@@ -88137,7 +88137,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 34956
+        "market_cap_m": 42119
       },
       {
         "ticker": "TWLO",
@@ -88166,7 +88166,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 26170
+        "market_cap_m": 26136
       },
       {
         "ticker": "VYLR",
@@ -88195,7 +88195,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 46004
+        "market_cap_m": 44629
       },
       {
         "ticker": "OKTA",
@@ -88224,7 +88224,7 @@
         "dist_52w_high": null,
         "dist_52w_low": null,
         "days_since_52w_high": null,
-        "market_cap_m": 34342
+        "market_cap_m": 39171
       }
     ]
   },
@@ -110138,387 +110138,6 @@
       ]
     },
     {
-      "ticker": "NDSN",
-      "name": "Nordson Corporation",
-      "sector": "Industrials",
-      "sub_industry": "Industrial Machinery & Supplies & Components",
-      "price": 325.6,
-      "rs_value": 0.4677,
-      "cloud_color": "green",
-      "bullish_crossover": false,
-      "bearish_crossover": false,
-      "days_since_crossover": null,
-      "rs_new_high": true,
-      "price_new_high": false,
-      "confluence": false,
-      "rs_slope_norm": 0.0324,
-      "trend_quality": 1,
-      "pct_from_52w_high": -3.8,
-      "score": 44.7,
-      "rs_trajectory": [
-        {
-          "date": "2026-08-11",
-          "rs": 0.40407
-        },
-        {
-          "date": "2026-08-12",
-          "rs": 0.402931
-        },
-        {
-          "date": "2026-08-13",
-          "rs": 0.398506
-        },
-        {
-          "date": "2026-08-14",
-          "rs": 0.397661
-        },
-        {
-          "date": "2026-08-17",
-          "rs": 0.400986
-        },
-        {
-          "date": "2026-08-18",
-          "rs": 0.396391
-        },
-        {
-          "date": "2026-08-19",
-          "rs": 0.402985
-        },
-        {
-          "date": "2026-08-20",
-          "rs": 0.438893
-        },
-        {
-          "date": "2026-08-21",
-          "rs": 0.433892
-        },
-        {
-          "date": "2026-08-24",
-          "rs": 0.437385
-        },
-        {
-          "date": "2026-08-25",
-          "rs": 0.435534
-        },
-        {
-          "date": "2026-08-26",
-          "rs": 0.436743
-        },
-        {
-          "date": "2026-08-27",
-          "rs": 0.429049
-        },
-        {
-          "date": "2026-08-28",
-          "rs": 0.421902
-        },
-        {
-          "date": "2026-08-31",
-          "rs": 0.419425
-        },
-        {
-          "date": "2026-09-01",
-          "rs": 0.412718
-        },
-        {
-          "date": "2026-09-02",
-          "rs": 0.413809
-        },
-        {
-          "date": "2026-09-03",
-          "rs": 0.410634
-        },
-        {
-          "date": "2026-09-04",
-          "rs": 0.412115
-        },
-        {
-          "date": "2026-09-08",
-          "rs": 0.41236
-        },
-        {
-          "date": "2026-09-09",
-          "rs": 0.410546
-        },
-        {
-          "date": "2026-09-10",
-          "rs": 0.405698
-        },
-        {
-          "date": "2026-09-11",
-          "rs": 0.412476
-        },
-        {
-          "date": "2026-09-14",
-          "rs": 0.406208
-        },
-        {
-          "date": "2026-09-15",
-          "rs": 0.409324
-        },
-        {
-          "date": "2026-09-16",
-          "rs": 0.410831
-        },
-        {
-          "date": "2026-09-17",
-          "rs": 0.409801
-        },
-        {
-          "date": "2026-09-18",
-          "rs": 0.409051
-        },
-        {
-          "date": "2026-09-21",
-          "rs": 0.406399
-        },
-        {
-          "date": "2026-09-22",
-          "rs": 0.413341
-        },
-        {
-          "date": "2026-09-23",
-          "rs": 0.418619
-        },
-        {
-          "date": "2026-09-24",
-          "rs": 0.421361
-        },
-        {
-          "date": "2026-09-25",
-          "rs": 0.422337
-        },
-        {
-          "date": "2026-09-28",
-          "rs": 0.432753
-        },
-        {
-          "date": "2026-09-29",
-          "rs": 0.431209
-        },
-        {
-          "date": "2026-09-30",
-          "rs": 0.429894
-        },
-        {
-          "date": "2026-10-01",
-          "rs": 0.43066
-        },
-        {
-          "date": "2026-10-02",
-          "rs": 0.433371
-        },
-        {
-          "date": "2026-10-05",
-          "rs": 0.431617
-        },
-        {
-          "date": "2026-10-06",
-          "rs": 0.428988
-        },
-        {
-          "date": "2026-10-07",
-          "rs": 0.421618
-        },
-        {
-          "date": "2026-10-08",
-          "rs": 0.422351
-        },
-        {
-          "date": "2026-10-09",
-          "rs": 0.421504
-        },
-        {
-          "date": "2026-10-12",
-          "rs": 0.424676
-        },
-        {
-          "date": "2026-10-13",
-          "rs": 0.424905
-        },
-        {
-          "date": "2026-10-14",
-          "rs": 0.427144
-        },
-        {
-          "date": "2026-10-15",
-          "rs": 0.426023
-        },
-        {
-          "date": "2026-10-16",
-          "rs": 0.422286
-        },
-        {
-          "date": "2026-10-19",
-          "rs": 0.422555
-        },
-        {
-          "date": "2026-10-20",
-          "rs": 0.425213
-        },
-        {
-          "date": "2026-10-21",
-          "rs": 0.42885
-        },
-        {
-          "date": "2026-10-22",
-          "rs": 0.417182
-        },
-        {
-          "date": "2026-10-23",
-          "rs": 0.419543
-        },
-        {
-          "date": "2026-10-26",
-          "rs": 0.420685
-        },
-        {
-          "date": "2026-10-27",
-          "rs": 0.421355
-        },
-        {
-          "date": "2026-10-28",
-          "rs": 0.422136
-        },
-        {
-          "date": "2026-10-29",
-          "rs": 0.427758
-        },
-        {
-          "date": "2026-10-30",
-          "rs": 0.42697
-        },
-        {
-          "date": "2026-11-02",
-          "rs": 0.435554
-        },
-        {
-          "date": "2026-11-03",
-          "rs": 0.438868
-        },
-        {
-          "date": "2026-11-04",
-          "rs": 0.431267
-        },
-        {
-          "date": "2026-11-05",
-          "rs": 0.423588
-        },
-        {
-          "date": "2026-11-06",
-          "rs": 0.421412
-        },
-        {
-          "date": "2026-11-09",
-          "rs": 0.430244
-        },
-        {
-          "date": "2026-11-10",
-          "rs": 0.433513
-        },
-        {
-          "date": "2026-11-11",
-          "rs": 0.433306
-        },
-        {
-          "date": "2026-11-12",
-          "rs": 0.431372
-        },
-        {
-          "date": "2026-11-13",
-          "rs": 0.430478
-        },
-        {
-          "date": "2026-11-16",
-          "rs": 0.435921
-        },
-        {
-          "date": "2026-11-17",
-          "rs": 0.4365
-        },
-        {
-          "date": "2026-11-18",
-          "rs": 0.441441
-        },
-        {
-          "date": "2026-11-19",
-          "rs": 0.442552
-        },
-        {
-          "date": "2026-11-20",
-          "rs": 0.445369
-        },
-        {
-          "date": "2026-11-23",
-          "rs": 0.446677
-        },
-        {
-          "date": "2026-11-24",
-          "rs": 0.445407
-        },
-        {
-          "date": "2026-11-25",
-          "rs": 0.447914
-        },
-        {
-          "date": "2026-11-27",
-          "rs": 0.445093
-        },
-        {
-          "date": "2026-11-30",
-          "rs": 0.443404
-        },
-        {
-          "date": "2026-12-01",
-          "rs": 0.453271
-        },
-        {
-          "date": "2026-12-02",
-          "rs": 0.451601
-        },
-        {
-          "date": "2026-12-03",
-          "rs": 0.458062
-        },
-        {
-          "date": "2026-12-04",
-          "rs": 0.461804
-        },
-        {
-          "date": "2026-12-07",
-          "rs": 0.454835
-        },
-        {
-          "date": "2026-12-08",
-          "rs": 0.458377
-        },
-        {
-          "date": "2026-12-09",
-          "rs": 0.457358
-        },
-        {
-          "date": "2026-12-10",
-          "rs": 0.451016
-        },
-        {
-          "date": "2026-12-11",
-          "rs": 0.462207
-        },
-        {
-          "date": "2026-12-14",
-          "rs": 0.465308
-        },
-        {
-          "date": "2026-12-15",
-          "rs": 0.46341
-        },
-        {
-          "date": "2026-12-16",
-          "rs": 0.467715
-        }
-      ]
-    },
-    {
       "ticker": "TMO",
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
@@ -111658,6 +111277,387 @@
         {
           "date": "2026-12-16",
           "rs": 0.224319
+        }
+      ]
+    },
+    {
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "price": 324.66,
+      "rs_value": 0.4664,
+      "cloud_color": "green",
+      "bullish_crossover": false,
+      "bearish_crossover": false,
+      "days_since_crossover": null,
+      "rs_new_high": true,
+      "price_new_high": false,
+      "confluence": false,
+      "rs_slope_norm": 0.0307,
+      "trend_quality": 0,
+      "pct_from_52w_high": -4.1,
+      "score": 24.2,
+      "rs_trajectory": [
+        {
+          "date": "2026-08-11",
+          "rs": 0.40407
+        },
+        {
+          "date": "2026-08-12",
+          "rs": 0.402931
+        },
+        {
+          "date": "2026-08-13",
+          "rs": 0.398506
+        },
+        {
+          "date": "2026-08-14",
+          "rs": 0.397661
+        },
+        {
+          "date": "2026-08-17",
+          "rs": 0.400986
+        },
+        {
+          "date": "2026-08-18",
+          "rs": 0.396391
+        },
+        {
+          "date": "2026-08-19",
+          "rs": 0.402985
+        },
+        {
+          "date": "2026-08-20",
+          "rs": 0.438893
+        },
+        {
+          "date": "2026-08-21",
+          "rs": 0.433892
+        },
+        {
+          "date": "2026-08-24",
+          "rs": 0.437385
+        },
+        {
+          "date": "2026-08-25",
+          "rs": 0.435534
+        },
+        {
+          "date": "2026-08-26",
+          "rs": 0.436743
+        },
+        {
+          "date": "2026-08-27",
+          "rs": 0.429049
+        },
+        {
+          "date": "2026-08-28",
+          "rs": 0.421902
+        },
+        {
+          "date": "2026-08-31",
+          "rs": 0.419425
+        },
+        {
+          "date": "2026-09-01",
+          "rs": 0.412718
+        },
+        {
+          "date": "2026-09-02",
+          "rs": 0.413809
+        },
+        {
+          "date": "2026-09-03",
+          "rs": 0.410634
+        },
+        {
+          "date": "2026-09-04",
+          "rs": 0.412115
+        },
+        {
+          "date": "2026-09-08",
+          "rs": 0.41236
+        },
+        {
+          "date": "2026-09-09",
+          "rs": 0.410546
+        },
+        {
+          "date": "2026-09-10",
+          "rs": 0.405698
+        },
+        {
+          "date": "2026-09-11",
+          "rs": 0.412476
+        },
+        {
+          "date": "2026-09-14",
+          "rs": 0.406208
+        },
+        {
+          "date": "2026-09-15",
+          "rs": 0.409324
+        },
+        {
+          "date": "2026-09-16",
+          "rs": 0.410831
+        },
+        {
+          "date": "2026-09-17",
+          "rs": 0.409801
+        },
+        {
+          "date": "2026-09-18",
+          "rs": 0.409051
+        },
+        {
+          "date": "2026-09-21",
+          "rs": 0.406399
+        },
+        {
+          "date": "2026-09-22",
+          "rs": 0.413341
+        },
+        {
+          "date": "2026-09-23",
+          "rs": 0.418619
+        },
+        {
+          "date": "2026-09-24",
+          "rs": 0.421361
+        },
+        {
+          "date": "2026-09-25",
+          "rs": 0.422337
+        },
+        {
+          "date": "2026-09-28",
+          "rs": 0.432753
+        },
+        {
+          "date": "2026-09-29",
+          "rs": 0.431209
+        },
+        {
+          "date": "2026-09-30",
+          "rs": 0.429894
+        },
+        {
+          "date": "2026-10-01",
+          "rs": 0.43066
+        },
+        {
+          "date": "2026-10-02",
+          "rs": 0.433371
+        },
+        {
+          "date": "2026-10-05",
+          "rs": 0.431617
+        },
+        {
+          "date": "2026-10-06",
+          "rs": 0.428988
+        },
+        {
+          "date": "2026-10-07",
+          "rs": 0.421618
+        },
+        {
+          "date": "2026-10-08",
+          "rs": 0.422351
+        },
+        {
+          "date": "2026-10-09",
+          "rs": 0.421504
+        },
+        {
+          "date": "2026-10-12",
+          "rs": 0.424676
+        },
+        {
+          "date": "2026-10-13",
+          "rs": 0.424905
+        },
+        {
+          "date": "2026-10-14",
+          "rs": 0.427144
+        },
+        {
+          "date": "2026-10-15",
+          "rs": 0.426023
+        },
+        {
+          "date": "2026-10-16",
+          "rs": 0.422286
+        },
+        {
+          "date": "2026-10-19",
+          "rs": 0.422555
+        },
+        {
+          "date": "2026-10-20",
+          "rs": 0.425213
+        },
+        {
+          "date": "2026-10-21",
+          "rs": 0.42885
+        },
+        {
+          "date": "2026-10-22",
+          "rs": 0.417182
+        },
+        {
+          "date": "2026-10-23",
+          "rs": 0.419543
+        },
+        {
+          "date": "2026-10-26",
+          "rs": 0.420685
+        },
+        {
+          "date": "2026-10-27",
+          "rs": 0.421355
+        },
+        {
+          "date": "2026-10-28",
+          "rs": 0.422136
+        },
+        {
+          "date": "2026-10-29",
+          "rs": 0.427758
+        },
+        {
+          "date": "2026-10-30",
+          "rs": 0.42697
+        },
+        {
+          "date": "2026-11-02",
+          "rs": 0.435554
+        },
+        {
+          "date": "2026-11-03",
+          "rs": 0.438868
+        },
+        {
+          "date": "2026-11-04",
+          "rs": 0.431267
+        },
+        {
+          "date": "2026-11-05",
+          "rs": 0.423588
+        },
+        {
+          "date": "2026-11-06",
+          "rs": 0.421412
+        },
+        {
+          "date": "2026-11-09",
+          "rs": 0.430244
+        },
+        {
+          "date": "2026-11-10",
+          "rs": 0.433513
+        },
+        {
+          "date": "2026-11-11",
+          "rs": 0.433306
+        },
+        {
+          "date": "2026-11-12",
+          "rs": 0.431372
+        },
+        {
+          "date": "2026-11-13",
+          "rs": 0.430478
+        },
+        {
+          "date": "2026-11-16",
+          "rs": 0.435921
+        },
+        {
+          "date": "2026-11-17",
+          "rs": 0.4365
+        },
+        {
+          "date": "2026-11-18",
+          "rs": 0.441441
+        },
+        {
+          "date": "2026-11-19",
+          "rs": 0.442552
+        },
+        {
+          "date": "2026-11-20",
+          "rs": 0.445369
+        },
+        {
+          "date": "2026-11-23",
+          "rs": 0.446677
+        },
+        {
+          "date": "2026-11-24",
+          "rs": 0.445407
+        },
+        {
+          "date": "2026-11-25",
+          "rs": 0.447914
+        },
+        {
+          "date": "2026-11-27",
+          "rs": 0.445093
+        },
+        {
+          "date": "2026-11-30",
+          "rs": 0.443404
+        },
+        {
+          "date": "2026-12-01",
+          "rs": 0.453271
+        },
+        {
+          "date": "2026-12-02",
+          "rs": 0.451601
+        },
+        {
+          "date": "2026-12-03",
+          "rs": 0.458062
+        },
+        {
+          "date": "2026-12-04",
+          "rs": 0.461804
+        },
+        {
+          "date": "2026-12-07",
+          "rs": 0.454835
+        },
+        {
+          "date": "2026-12-08",
+          "rs": 0.458377
+        },
+        {
+          "date": "2026-12-09",
+          "rs": 0.457358
+        },
+        {
+          "date": "2026-12-10",
+          "rs": 0.451016
+        },
+        {
+          "date": "2026-12-11",
+          "rs": 0.460873
+        },
+        {
+          "date": "2026-12-14",
+          "rs": 0.463965
+        },
+        {
+          "date": "2026-12-15",
+          "rs": 0.462072
+        },
+        {
+          "date": "2026-12-16",
+          "rs": 0.466365
         }
       ]
     }
